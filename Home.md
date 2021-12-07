@@ -1,5 +1,8 @@
 Welcome to the BuurtKaart wiki!
 
+# GIS
+We maken gebruik van Coordinate Reference System EPSG:28992 Amersfoort / RD New. Dit is een bij gemeenten veel gebruikt CRS en hiermee rekenen we in meters in plaats van graden.
+
 Databronnen
 * OpenStreetMap (straten, wegen, speelterreinen)
 * CBS voor gebied en statistiek
