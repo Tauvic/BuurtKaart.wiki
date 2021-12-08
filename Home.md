@@ -1,4 +1,14 @@
-Welcome to the BuurtKaart wiki!
+Inhoud:
+* Installatie QGIS
+* Instellen QGIS (configuratie + plugins)
+* Overzicht benodigde en optionele data
+* Het laad en verwerkproces (afhankelijkheden en opties)
+* Inladen data
+  * CBS statistieken
+  * OpenStreetMap data
+  * Optionele data (GBT)
+* Doorrekenen (Leefgebied)
+* Genereren kaarten en rapporten
 
 # GIS
 We maken gebruik van Coordinate Reference System EPSG:28992 Amersfoort / RD New. Dit is een bij gemeenten veel gebruikt CRS en hiermee rekenen we in meters in plaats van graden.
