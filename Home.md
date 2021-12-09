@@ -3,8 +3,9 @@
 | Parameter  | Waarde | Omschrijving |
 | ------------- | ------------- | ------------- |
 | p_gemeente  | Ermelo  | Gemeente |
-| p_kind_leeftijd1  | 6  | voor basis school |
-| p_kind_leeftijd2  | 12  | basis school |
+| p_kind_minimum  | 15  | Behoud speelterrein tot aantal onder deze waarde daalt |
+| p_kind_leeftijd1  | 6  | voor basis school leeftijd |
+| p_kind_leeftijd2  | 12  | basis school leeftijd |
 | p_kind_bereik1 | 100 | 0-6 jaar 100 meter
 | p_kind_bereik2 |300 | 7-12 jaar 300 meter
 | p_kind_bereik3 |1000 | 12-17 jaar 1000 meter |
@@ -27,8 +28,13 @@ De onderste laag is de achtergrond gebaseerd op OpenStreetMap.
   * Overig
   * Spoor
 * CBS Statistiek
-* CBS Buurten
-* CBS Gemeenten
+  * CBS Statistiek
+  * CBS Buurten
+  * CBS Gemeenten
+* BGT Functie
+  * BegroeidTerreindeel
+  * Functioneelgebied
+* Gebied_1
 * OpenStreetMap
 
 # GIS
