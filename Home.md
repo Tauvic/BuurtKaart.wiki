@@ -15,26 +15,26 @@
 De kaart bestaat uit een aantal kaartlagen. De volgorde is van belang voor een goede visualisatie.
 De onderste laag is de achtergrond gebaseerd op OpenStreetMap.
 
-* Barrier
 * Terreinen
-  * Terrein
-  * Terrein_object
-  * Terrein_1
+  * Terrein (speelterrein)
+  * Terrein_object (speeltoestellen, bank, picknicktafel)
+  * Terrein_1 (bereik kinderen)
   * Terrein_2
   * Terrein_3
 * Wegen
-  * Klasse1
-  * Klasse2
-  * Overig
+  * Barrier (handmatig bepaalde barrière)
+  * Klasse1 (druk)
+  * Klasse2 (heel druk)
+  * Overig (30km, voet en fietspaden)
   * Spoor
 * CBS Statistiek
   * CBS Statistiek
   * CBS Buurten
   * CBS Gemeenten
 * BGT Functie
-  * Functioneelgebied
-  * BegroeidTerreindeel
-  * OnbegroeidTerreindeel ???
+  * Functioneelgebied (speelterrein, uitlaatgebied)
+  * BegroeidTerreindeel (gras, bos)
+  * OnbegroeidTerreindeel ??? (zand, tegels, braakliggend)
 * Gebied_1
 * OpenStreetMap
 
