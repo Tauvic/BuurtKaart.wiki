@@ -1,4 +1,35 @@
+# Parameters
 
+| Parameter  | Waarde | Omschrijving |
+| ------------- | ------------- | ------------- |
+| p_gemeente  | Ermelo  | Gemeente |
+| p_kind_leeftijd1  | 6  | voor basis school |
+| p_kind_leeftijd2  | 12  | basis school |
+| p_kind_bereik1 | 100 | 0-6 jaar 100 meter
+| p_kind_bereik2 |300 | 7-12 jaar 300 meter
+| p_kind_bereik3 |1000 | 12-17 jaar 1000 meter |
+
+# Kaart lagen
+
+De kaart bestaat uit een aantal kaartlagen. De volgorde is van belang voor een goede visualisatie.
+De onderste laag is de achtergrond gebaseerd op OpenStreetMap.
+
+* Barrier
+* Terreinen
+  * Terrein
+  * Terrein_object
+  * Terrein_1
+  * Terrein_2
+  * Terrein_3
+* Wegen
+  * Klasse1
+  * Klasse2
+  * Overig
+  * Spoor
+* CBS Statistiek
+* CBS Buurten
+* CBS Gemeenten
+* OpenStreetMap
 
 # GIS
 We maken gebruik van Coordinate Reference System EPSG:28992 Amersfoort / RD New. Dit is een bij gemeenten veel gebruikt CRS en hiermee rekenen we in meters in plaats van graden.
