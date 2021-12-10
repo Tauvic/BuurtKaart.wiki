@@ -3,7 +3,8 @@
 | Parameter  | Waarde | Omschrijving |
 | ------------- | ------------- | ------------- |
 | p_gemeente  | Ermelo  | Gemeente |
-| p_kind_minimum  | 15  | Behoud speelterrein tot aantal onder deze waarde daalt |
+| p_kind_gewenst  | 30  | Maak speelterrein als er zoveel kinderen zijn |
+| p_kind_minimum  | 15  | Behoud speelterrein tot het aantal kinderen onder deze waarde daalt |
 | p_kind_leeftijd1  | 6  | voor basis school leeftijd |
 | p_kind_leeftijd2  | 12  | basis school leeftijd |
 | p_kind_bereik1 | 100 | 0-6 jaar 100 meter
