@@ -39,6 +39,21 @@ De onderste laag is de achtergrond gebaseerd op OpenStreetMap.
 * Gebied_1
 * OpenStreetMap
 
+
+## Tabel gebied1
+
+| Veld  | Omschrijving |
+| ------------- | ------------- | 
+| kind 0-15 | Totaal aantal kinderen 0-15 jaar |
+| kind_speel | Aantal kinderen dat kan spelen |
+| kind_perc | Percentage dat kan spelen |
+| kind_oppervlakte | Speelruimte per kind |
+| terrein_aantal | Aantal speel terreinen |
+| terrein_percentage | Percentage oppervlakte terreinen tov bewoond |
+| oppervlakte_terrein | totaal oppervlakte speel terrein |
+| oppervlakte_bewoond | totaal oppervlakte bewoond |
+| oppervlakte_totaal | totaal oppervlakte |
+
 # GIS
 We maken gebruik van Coordinate Reference System EPSG:28992 Amersfoort / RD New. Dit is een bij gemeenten veel gebruikt CRS en hiermee rekenen we in meters in plaats van graden.
 
