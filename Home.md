@@ -41,10 +41,22 @@ De onderste laag is de achtergrond gebaseerd op OpenStreetMap.
 
 ## Data model
 
-https://www.guru99.com/dimensional-model-data-warehouse.html
+Dimensional modeling: https://www.guru99.com/dimensional-model-data-warehouse.html
 
+Vragen:
+* Huidige situatie:
+  * Hoeveel speelterreinen zijn er in mijn gemeente, wijk, buurt?
+  * Hoeveel speelruimte is er voor de kinderen in deze wijk?
+  * Hoeveel kinderen van 0-6 jaar hebben goede toegang tot een speelterrein in deze wijk?
+  * Waar wonen kinderen van 0-6 jaar die geen goede toegang hebben tot een speelterrein in deze wijk?
+  * Welke buurt heeft het meeste/minste te bieden aan kinderen? 
+  * Is de hoeveelheid speelruimte evenredig en eerlijk verdeeld?
+* Verbetering:
+  * Zijn er nog meer geschikte locaties beschikbaar om te spelen?
+  * Hoe kunnen we de beschikbare ruimte beter inrichten met het huidige budget
+  * Hoe kunnen we meer doen met minder budget
 
-Doel: wie, wat, waar, wanneer
+Doel: wie, wat, waar, wanneer, waarom
 
 Dimensie
 * gebied: gemeente - wijk - buurt - leefgebied
@@ -52,9 +64,11 @@ Dimensie
 * doelgroep ***: vast nog wel meer 
 * voorziening: speeltuin, bank, afvalbak, hondenuitlaatgebied
 
+Objecten: mensen, gebied, dingen op straat, budget
+
 Feiten:
 * aantal (speelterreinen, mensen)
-* oppervlakte (terrien)
+* oppervlakte (terrein)
 
 ## Tabel gebied1
 
