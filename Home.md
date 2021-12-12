@@ -11,7 +11,7 @@
 | p_kind_bereik2 |300 | 7-12 jaar 300 meter
 | p_kind_bereik3 |1000 | 12-17 jaar 1000 meter |
 
-# Kaart lagen
+## Kaart lagen
 
 De kaart bestaat uit een aantal kaartlagen. De volgorde is van belang voor een goede visualisatie.
 De onderste laag is de achtergrond gebaseerd op OpenStreetMap.
@@ -41,17 +41,24 @@ De onderste laag is de achtergrond gebaseerd op OpenStreetMap.
 
 ## Data model
 
-Dimensional modeling: https://www.guru99.com/dimensional-model-data-warehouse.html
+* Dimensional modeling: https://www.guru99.com/dimensional-model-data-warehouse.html
+* Ter inspiratie allerlei data van de stad Amsterdam: https://maps.amsterdam.nl/open_geodata/
+
+Idee: Neem contact op met Amsterdam over een buurtkaart met speelterreinen
 
 Vragen:
 * Huidige situatie:
   * Hoeveel speelterreinen zijn er in mijn gemeente, wijk, buurt?
-  * Hoeveel speelruimte is er voor de kinderen in deze wijk?
-  * Hoeveel kinderen van 0-6 jaar hebben goede toegang tot een speelterrein in deze wijk?
+  * Hoeveel speelruimte is er voor de kinderen in deze wijk (vierkante meter)?
+  * Welke voorzieningen zijn er op de speelterreinen (toestellen, ondergrond, beplanting, verlichting, omheining, veiligheid, toezicht)
+  * Hoeveel kinderen kunnen op dit speelterrein spelen?
+  * Heeft dit speelterrein last van hondenpoep?
+  * Hoeveel kinderen van 0-6 jaar hebben goede toegang (afstand) tot een speelterrein in deze wijk?
   * Waar wonen kinderen van 0-6 jaar die geen goede toegang hebben tot een speelterrein in deze wijk?
   * Welke buurt heeft het meeste/minste te bieden aan kinderen? 
   * Is de hoeveelheid speelruimte evenredig en eerlijk verdeeld?
-* Verbetering:
+* Analyse en verbetering:
+  * Voldoet de huidige situatie aan de normen en richtlijnen?
   * Zijn er nog meer geschikte locaties beschikbaar om te spelen?
   * Hoe kunnen we de beschikbare ruimte beter inrichten met het huidige budget
   * Hoe kunnen we meer doen met minder budget
@@ -62,13 +69,15 @@ Dimensie
 * gebied: gemeente - wijk - buurt - leefgebied
 * doelgroep leeftijd: 0-6 ,6-12 , 12-17 jaar
 * doelgroep ***: vast nog wel meer 
-* voorziening: speeltuin, bank, afvalbak, hondenuitlaatgebied
+* voorziening: speeltuin, bank, picknicktafel, afvalbak, hondenuitlaatgebied
 
 Objecten: mensen, gebied, dingen op straat, budget
 
 Feiten:
 * aantal (speelterreinen, mensen)
 * oppervlakte (terrein)
+* kwaliteit (schaal: [onvoldoende, voldoende, goed])
+* financieel (kosten aanleg, onderhoud)
 
 ## Tabel gebied1
 
