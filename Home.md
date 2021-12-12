@@ -41,9 +41,20 @@ De onderste laag is de achtergrond gebaseerd op OpenStreetMap.
 
 ## Data model
 
-dimensie
+https://www.guru99.com/dimensional-model-data-warehouse.html
+
+
+Doel: wie, wat, waar, wanneer
+
+Dimensie
 * gebied: gemeente - wijk - buurt - leefgebied
-* leeftijd doelgroep: 0-6,6-12, 12-17
+* doelgroep leeftijd: 0-6 ,6-12 , 12-17 jaar
+* doelgroep ***: vast nog wel meer 
+* voorziening: speeltuin, bank, afvalbak, hondenuitlaatgebied
+
+Feiten:
+* aantal (speelterreinen, mensen)
+* oppervlakte (terrien)
 
 ## Tabel gebied1
 
