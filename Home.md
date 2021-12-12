@@ -39,6 +39,11 @@ De onderste laag is de achtergrond gebaseerd op OpenStreetMap.
 * Gebied_1
 * OpenStreetMap
 
+## Data model
+
+dimensie
+* gebied: gemeente - wijk - buurt - leefgebied
+* leeftijd doelgroep: 0-6,6-12, 12-17
 
 ## Tabel gebied1
 
