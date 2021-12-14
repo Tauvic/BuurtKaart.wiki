@@ -120,6 +120,31 @@ Feiten:
 | oppervlakte_totaal | totaal oppervlakte |
 | terrein_beschikbaar| totaal aantal beschikbare speellocaties (potentieel + in gebruik ) |
 
+# Tabellen
+
+**Terrein**
+| cid | name | type | notnull | dflt_value | pk | 
+| --- | --- | --- | --- | --- | --- |  
+| 0 | id | INTEGER | 0 | None | 1 | 
+| 1 | geom | MULTIPOLYGON | 0 | None | 0 | 
+| 2 | osm_way_id | BIGINT | 0 | None | 0 | 
+| 3 | name | TEXT | 0 | None | 0 | 
+| 4 | operator | TEXT | 0 | None | 0 | 
+| 5 | ref_gem | TEXT | 0 | None | 0 | 
+| 6 | access | TEXT | 0 | None | 0 | 
+| 7 | surface | TEXT | 0 | None | 0 | 
+| 8 | leisure | TEXT | 0 | None | 0 | 
+| 9 | landuse | TEXT | 0 | None | 0 | 
+| 10 | lit | TEXT | 0 | None | 0 | 
+| 11 | barrier | TEXT | 0 | None | 0 | 
+| 12 | sport | TEXT | 0 | None | 0 | 
+| 13 | min_age | BIGINT | 0 | None | 0 | 
+| 14 | max_age | BIGINT | 0 | None | 0 | 
+| 15 | image | TEXT | 0 | None | 0 | 
+| 16 | description | TEXT | 0 | None | 0 | 
+| 17 | other_tags | TEXT | 0 | None | 0 | 
+
+
 # GIS
 We maken gebruik van Coordinate Reference System EPSG:28992 Amersfoort / RD New. Dit is een bij gemeenten veel gebruikt CRS en hiermee rekenen we in meters in plaats van graden.
 
