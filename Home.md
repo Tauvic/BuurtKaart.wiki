@@ -18,6 +18,7 @@ Beschrijving:
 * De overzichten worden getoond in QGIS
 * Met QGIS kan je analyses doen
 * Vanuit QGIS maak je rapportages die je kan delen
+* Deel de overzichten van deze en andere gemeentes via een web dashboard (ArcGIS Online)
 
 # Techniek
 
@@ -31,8 +32,9 @@ Beschrijving:
 | p_kind_leeftijd1  | 6  | doelgroep 1 (voor basis school leeftijd) |
 | p_kind_leeftijd2  | 12  | doelgroep 2 (basis school leeftijd) |
 | p_kind_bereik1 | 100 | 0-6 jaar 100 meter
-| p_kind_bereik2 |300 | 7-12 jaar 300 meter
-| p_kind_bereik3 |1000 | 12-17 jaar 1000 meter |
+| p_kind_bereik2 | 300 | 7-12 jaar 300 meter
+| p_kind_bereik3 | 1000 | 12-17 jaar 1000 meter |
+| p_terrein_punt | 3 | Zet puntlocaties om in een rond terrein met straal van 3 meter |
 
 ## Kaart lagen
 
