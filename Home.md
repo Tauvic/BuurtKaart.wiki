@@ -148,6 +148,12 @@ Metadata: SELECT * FROM pragma_table_info('terrein')
 | 16 | description | TEXT | 0 | None | 0 | 
 | 17 | other_tags | TEXT | 0 | None | 0 | 
 
+# Data verwerking
+
+## Bereken leefgebied (koekjesvorm methode)
+
+* Maak een samenvatting van alle wegen klasse1 en 2, spoorwegen en barrieres
+* Leg deze over het grondgebied van de gemeente en stamp de gebieden uit
 
 # GIS
 We maken gebruik van Coordinate Reference System EPSG:28992 Amersfoort / RD New. Dit is een bij gemeenten veel gebruikt CRS en hiermee rekenen we in meters in plaats van graden.
