@@ -105,6 +105,10 @@ Feiten:
 * kwaliteit (schaal: [onvoldoende, voldoende, goed])
 * financieel (kosten aanleg, onderhoud)
 
+Bron: Spacialite database
+
+Metadata: SELECT * FROM pragma_table_info('terrein') 
+
 ## Tabel gebied1
 
 | Veld  | Omschrijving |
@@ -120,7 +124,7 @@ Feiten:
 | oppervlakte_totaal | totaal oppervlakte |
 | terrein_beschikbaar| totaal aantal beschikbare speellocaties (potentieel + in gebruik ) |
 
-# Tabellen
+# Tabel terrein
 
 **Terrein**
 | cid | name | type | notnull | dflt_value | pk | 
