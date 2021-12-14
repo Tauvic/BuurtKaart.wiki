@@ -11,7 +11,17 @@ Beschrijving:
 * De meest voorkomende vorm is een vlak (we hebben de omtrek in kaart gebracht en daarmee de locatie en oppervlakte)
 * De meest uitgebreide vorm zijn meerdere speelvlakken die bij elkaar in de buurt liggen. Denk hierbij aan een speelterrein doorsneden door een weg, pad of water. Dit is dan toch één speelterrein omdat we dat zo willen zien en er daarom één naam aan geven.
 
-# Parameters
+# In het kort
+
+* De data word in een kleine database opgeslagen
+* Vanuit de database worden overzichten gemaakt
+* De overzichten worden getoond in QGIS
+* Met QGIS kan je analyses doen
+* Vanuit QGIS maak je rapportages die je kan delen
+
+# Techniek
+
+## Parameters
 
 | Parameter  | Waarde | Omschrijving |
 | ------------- | ------------- | ------------- |
