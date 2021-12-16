@@ -14,7 +14,7 @@
 | p_kind_bereik3 | 1000 | 12-17 jaar 1000 meter |
 | p_terrein_punt | 3 | Zet puntlocaties om in een rond terrein met straal van 3 meter |
 
-## Data model
+# Data model
 
 * Dimensional modeling: https://www.guru99.com/dimensional-model-data-warehouse.html
 * Ter inspiratie allerlei data van de stad Amsterdam: https://maps.amsterdam.nl/open_geodata/
@@ -73,7 +73,7 @@ Metadata: SELECT * FROM pragma_table_info('terrein')
 | oppervlakte_totaal | totaal oppervlakte |
 | terrein_beschikbaar| totaal aantal beschikbare speellocaties (potentieel + in gebruik ) |
 
-# Tabel terrein
+## Tabel terrein
 
 **Terrein**
 | cid | name | type | notnull | dflt_value | pk | 
@@ -98,6 +98,14 @@ Metadata: SELECT * FROM pragma_table_info('terrein')
 | 17 | other_tags | TEXT | 0 | None | 0 | 
 
 # Data verwerking
+
+## Globaal process
+| Stap | Bron | Omschrijving |
+|---| --- | --- |
+| Import CBS Gemeente | CBS | Basis tabel |
+| Import_wegen_OSM | OSM | Wegen |
+| Bereken_gebied | | |
+| Import_terrein_OSM | OSM | Speelterreinen |
 
 ## Bereken leefgebied (koekjesvorm methode)
 
