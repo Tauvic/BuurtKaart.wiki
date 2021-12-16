@@ -1,4 +1,4 @@
-# De techniek
+# Project inrichting
 
 ## Parameters
 
@@ -13,34 +13,6 @@
 | p_kind_bereik2 | 300 | 7-12 jaar 300 meter
 | p_kind_bereik3 | 1000 | 12-17 jaar 1000 meter |
 | p_terrein_punt | 3 | Zet puntlocaties om in een rond terrein met straal van 3 meter |
-
-## Kaart lagen
-
-De kaart bestaat uit een aantal kaartlagen. De volgorde is van belang voor een goede visualisatie.
-De onderste laag is de achtergrond gebaseerd op OpenStreetMap.
-
-* Terreinen
-  * Terrein (speelterrein)
-  * Terrein_object (speeltoestellen, bank, picknicktafel)
-  * Terrein_1 (bereik kinderen)
-  * Terrein_2
-  * Terrein_3
-* Wegen
-  * Barrier (handmatig bepaalde barrière)
-  * Klasse1 (druk)
-  * Klasse2 (heel druk)
-  * Overig (30km, voet en fietspaden)
-  * Spoor
-* CBS Statistiek
-  * CBS Statistiek
-  * CBS Buurten
-  * CBS Gemeenten
-* BGT Functie
-  * Functioneelgebied (speelterrein, uitlaatgebied)
-  * BegroeidTerreindeel (gras, bos)
-  * OnbegroeidTerreindeel ??? (zand, tegels, braakliggend)
-* Gebied_1
-* OpenStreetMap
 
 ## Data model
 
