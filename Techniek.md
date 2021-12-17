@@ -105,7 +105,7 @@ Metadata: SELECT * FROM pragma_table_info('terrein')
 | Import CBS Gemeente | CBS | Basis tabel |
 | Import_wegen_OSM | OSM | Wegen |
 | Import_terrein_OSM | OSM | Speelterreinen |
-| Bereken_gebied | | |
+| Bereken_gebied | | Bereken **leefgebied** en vervolgens voor elk leefgebied het **terrein_bereik** |
 
 
 ## Bereken leefgebied (koekjesvorm methode)
