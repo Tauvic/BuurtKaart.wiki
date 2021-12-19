@@ -1,3 +1,13 @@
+# Installatie
+
+Installatie op windows
+
+* Ga naar: https://www.qgis.org/nl/site/forusers/download.html
+* Download: QGIS-OSGeo4W-3.22.1-1.msi (1GB groot)
+* Maak directory: C:\data\QGIS
+* Installeer: voer uit 
+* Installeer plugins:
+
 # Project inrichting
 
 ## Parameters
