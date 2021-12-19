@@ -1,12 +1,21 @@
 # Installatie
 
-Installatie op windows
+## Installatie op windows
 
 * Ga naar: https://www.qgis.org/nl/site/forusers/download.html
 * Download: QGIS-OSGeo4W-3.22.1-1.msi (1GB groot)
 * Maak directory: C:\data\QGIS
 * Installeer: voer uit 
 * Installeer plugins:
+  * QuickOSM
+
+## Git hub
+
+https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
+
+## GIS Cloud 
+
+https://www.qgiscloud.com/en/pages/quickstart
 
 # Project inrichting
 
