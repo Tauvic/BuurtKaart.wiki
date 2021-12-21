@@ -7,7 +7,8 @@
 * Maak directory: C:\data\QGIS
 * Installeer: voer uit 
 * Installeer plugins:
-  * QuickOSM
+  * QuickOSM (importeer uit OpenStreetMap)
+  * Append Features to Layer (ETL workflow)
 
 ## Git hub
 
