@@ -125,6 +125,7 @@ Metadata: SELECT * FROM pragma_table_info('terrein')
 | Download | CBS | Basis tabel CBS_Gemeente, CBS_Buurten en CBS_Statistiek |
 | Import_CBS | CBS | Basis tabel CBS_Gemeente en CBS_Statistiek |
 | Import_wegen_OSM | OSM | Wegen |
+| Import_wegen_Spoor | OSM | Spoorlijnen |
 | Import_terrein_OSM | OSM | Speelterreinen |
 | Bereken_gebied | | Bereken **leefgebied** en vervolgens voor elk leefgebied het **terrein_bereik** |
 
