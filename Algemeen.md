@@ -1,3 +1,5 @@
+De opzet is om een systeem te ontwikkelen waarmee je zelf een BuurtKaart kan maken. We maken hiervoor gebruik van QGIS een gratis opensource GIS systeem dat eenvoudig op elke computer te installeren is.
+
 # Hoe gaat dit werken
 
 * Lees je in op dit onderwerp (zie links naar artikelen)
