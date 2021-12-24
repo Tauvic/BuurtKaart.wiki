@@ -1,5 +1,13 @@
 # Speelterreinen
 
+Speelterreinen zijn van belang voor kinderen maar ook als ontmoetingsplaats voor volwassenen.
+
+Ik ga uit van de richtlijnen in Handboek spelen met ruimte: (Normen opgesteld VNG, Jantje beton) en de Handleiding bij Rotterdamse norm.
+
+De speelterreinen in de gemeente Ermelo staan nu op OpenStreetMap je kan ze nu ook makkelijk terug vinden in Mapcomplete en met de gratis OSMAnd App. Een eerste versie van een drie dimensionale kaart toont de buurt vanuit het gezichtpunt van een kind. Zo kan je al goed een indruk krijgen van de bereikbaarheid en de verdeling. Het gebied is opgedeeld in barriére gebieden volgens de richtlijnen.
+
+Ik werk nu aan het nog duidelijker maken van de bereikbaarheid door visualisatie.
+
 ![kaart](https://tauvicr.files.wordpress.com/2021/11/qgis_buurtkaart.png) 
 
 Als voorbeeld beschrijf ik hoe je de speelvoorzieningen in de wijk kan inventariseren en vergelijken met de norm om hiermee verbetervoorstellen op te stellen. 
