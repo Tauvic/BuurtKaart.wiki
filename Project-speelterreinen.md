@@ -1,6 +1,19 @@
 # Speelterreinen
 
-Speelterreinen zijn van belang voor kinderen maar ook als ontmoetingsplaats voor volwassenen.
+Speelterreinen zijn van belang voor kinderen om te kunnen spelen, maar ze kunnen ook dienen als ontmoetingsplaats voor volwassenen.
+We willen een overzicht waar de speelterreinen zijn, de kwaliteit en de beschikbaarheid om er te kunnen spelen.
+
+<img src="https://tauvicr.files.wordpress.com/2021/11/qgis_buurtkaart.png" align="right" width="500" alt="Overzichtkaart">
+
+Vragen en informatie behoefte:
+* waar zijn speelterreinen en voor welke doelgroep (0-6, 6-12, 12-17 jaar)
+* zijn de speelterreinen goed en eerlijk verdeeld over de gemeente
+* hoe is de bereikbaarheid voor kinderen (hoeveel hebben wel/geen toegang)
+* hoe kunnen we de situatie goed en efficiënt verbeteren als dat nodig blijkt te zijn
+
+Wat we nodig denken te hebben:
+* Overzichtskaart met de locaties van speelterreinen en hun kenmerken
+* Overzicht van de kwaliteit, de bereikbaarheid voor diverse doelgroepen
 
 Ik ga uit van de richtlijnen in Handboek spelen met ruimte: (Normen opgesteld VNG, Jantje beton) en de Handleiding bij Rotterdamse norm.
 
@@ -8,7 +21,9 @@ De speelterreinen in de gemeente Ermelo staan nu op OpenStreetMap je kan ze nu o
 
 Ik werk nu aan het nog duidelijker maken van de bereikbaarheid door visualisatie.
 
-![kaart](https://tauvicr.files.wordpress.com/2021/11/qgis_buurtkaart.png) 
+![kaart](https://tauvicr.files.wordpress.com/2021/11/qgis_buurtkaart.png | width=300) 
+
+
 
 Als voorbeeld beschrijf ik hoe je de speelvoorzieningen in de wijk kan inventariseren en vergelijken met de norm om hiermee verbetervoorstellen op te stellen. 
 De kennis die ik heb opgedaan is hiermee beschikbaar voor alle buurtbewoners en wijkverenigingen. Lees: [Breng je buurt in kaart en doe er wat mee](https://tauvicr.wordpress.com/2021/11/20/breng-je-buurt-in-kaart-en-doe-er-wat-mee/)
@@ -16,22 +31,19 @@ De kennis die ik heb opgedaan is hiermee beschikbaar voor alle buurtbewoners en 
 
 Bronnen: OpenStreetMap, Basisregistratie Grootschalige Topografie (BGT)
 
+## Welke informatie staat er tot onze beschikking
+
 Faciliteiten en voorzieningen:
 * Speelterreinen
 * Groenvoorziening en hondenuitlaatplaatsen
 * Wegen en paden
 * Water: vijvers sloten en kanalen
 
-Inrichting en bevolkings opbouw:
+Inrichting en bevolkingsopbouw:
 * CBS Gemeentes
 * CBS wijken en buurten
 * CBS statistiek 100m
 
-Vragen en informatie behoefte:
-* waar zijn speelterreinen en voor welke doelgroep
-* zijn de speeltereinen goed en eerlijk verdeeld over de gemeente
-* hoe is de bereikbaarheid voor kinderen (hoeveel hebben wel/geen toegang)
-* hoe kunnen we de situatie verbeteren
 
 # Begrippen en definities
 
