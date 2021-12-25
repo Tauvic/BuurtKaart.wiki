@@ -6,7 +6,7 @@ Inhoud:
     * [Zwerfvuil opruimen](https://github.com/Tauvic/BuurtKaart/wiki/Zwerfvuil)
   * Voorzieningen
     * [Speelterreinen](https://github.com/Tauvic/BuurtKaart/wiki/Project-speelterreinen)
-  * Toegankelijkheid
+  * Veiligheid & toegankelijkheid
     * [Begaanbare stoepen](https://github.com/Tauvic/BuurtKaart/wiki/Begaanbare-stoepen)
     * [Veilig routes](https://github.com/Tauvic/BuurtKaart/wiki/Veilige-routes)
 * [Techniek](https://github.com/Tauvic/BuurtKaart/wiki/Techniek)
