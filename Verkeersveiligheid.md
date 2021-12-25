@@ -3,6 +3,7 @@ Verkeersongevallen:
 * Objectieve en subjectieve metingen
 * Geregistreerde verkeersongevallen
 * Verkeerskundige maatregelen
+* Preventieve maatregelen: voorlichting, onderwijs
 * Handhaving
 
 Wat kunnen wij hier mee?
