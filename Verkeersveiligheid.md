@@ -12,6 +12,7 @@ Verkeersongevallen:
 Wat kunnen wij hier mee?
 
 Meer lezen:
+* [Via.nl en Bliq Data](https://www.bliq.report/nl-NL/NLD/2021_06/2_1511/1_61009235#52.2995/5.6236/11.1844)
 * [Afstudeerscriptie: Verkeersveiligheid Beter Benutten
 ](pdf)
 * [Zoetermeer Stadspeiling 2020 - Deelrapport verkeersveiligheid en fietsgebruik](https://zoetermeer.incijfers.nl/handlers/ballroom.ashx?function=goodpractice_getattachment&id=755&filename=(nl-NL)-2021-717-Stadspeiling%202020%20Deelrapport%20verkeersveiligheid%20en%20fietsgebruik.pdf)
