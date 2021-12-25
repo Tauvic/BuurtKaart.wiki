@@ -3,7 +3,7 @@
 Speelterreinen zijn van belang voor kinderen om te kunnen spelen, maar ze kunnen ook dienen als ontmoetingsplaats voor volwassenen.
 We willen een overzicht van de speelterreinen, de kwaliteit en de bereikbaarheid voor kinderen.
 
-<img src="https://tauvicr.files.wordpress.com/2021/11/qgis_buurtkaart.png" align="right" width="500" alt="Overzichtkaart">
+<img src="https://tauvicr.files.wordpress.com/2021/11/qgis_buurtkaart.png" align="right" width="50%" alt="Overzichtkaart">
 
 Vragen en informatie behoefte:
 * waar zijn speelterreinen en voor welke doelgroep (0-6, 6-12, 12-17 jaar)
