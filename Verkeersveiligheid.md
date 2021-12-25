@@ -1,9 +1,11 @@
+Verkeersongevallen:
 * Oorzaken
 * Objectieve en subjectieve metingen
 * Geregistreerde verkeersongevallen
 * Verkeerskundige maatregelen
 * Handhaving
 
+Wat kunnen wij hier mee?
 
 Meer lezen:
 * [Afstudeerscriptie: Verkeersveiligheid Beter Benutten
