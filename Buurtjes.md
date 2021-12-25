@@ -11,4 +11,5 @@ Om kosten te besparen worden kranten en tijdschriften gedeeld, wordt op elkaars 
 
 * Overzichtkaart (waar is mijn buurtje)
 * Enige statistische data over de buurt (wie woont daar en wat zijn dat voor soort mensen)
+* Overzicht van evenementen (kalender)
 
