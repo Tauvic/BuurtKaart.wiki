@@ -18,6 +18,8 @@ Wat we nodig denken te hebben:
 
 Ik ga uit van de richtlijnen in [Handboek spelen met ruimte](https://vng.nl/files/vng/handboekspelenmetruimte.pdf): (Normen opgesteld VNG, Jantje beton) en de [Handleiding bij Rotterdamse norm](http://spelenenbewegen.nl/wp-content/uploads/2016/04/Handleiding-Rotterdamse-norm-Buitenspeelruimte_def.pdf).
 
+![Analyse bereikbaarheid](https://tauvicr.files.wordpress.com/2021/12/buurtkaart.png?w=1024)
+
 De kennis die ik heb opgedaan is hiermee beschikbaar voor alle buurtbewoners en wijkverenigingen. Lees: [Breng je buurt in kaart en doe er wat mee](https://tauvicr.wordpress.com/2021/11/20/breng-je-buurt-in-kaart-en-doe-er-wat-mee/)
 
 ## Welke informatie hebben we nodig en welk staat er tot onze beschikking
