@@ -4,6 +4,8 @@ De opzet is om een systeem te ontwikkelen waarmee je zelf een BuurtKaart kan mak
 In principe selecteer je je gemeente drukt op een knop en de data word ingeladen en voorbewerkt.
 We maken hiervoor gebruik van QGIS een gratis opensource GIS systeem dat eenvoudig op elke computer te installeren is.
 
+![BuurtKaart](https://tauvicr.files.wordpress.com/2021/12/buurtkaart.png?w=1024)
+
 # Hoe gaat dit werken
 
 * Lees je in op dit onderwerp (zie links naar artikelen)
