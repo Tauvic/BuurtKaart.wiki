@@ -9,9 +9,10 @@ Om kosten te besparen worden kranten en tijdschriften gedeeld, wordt op elkaars 
 
 # Wat hebben we nodig
 
-* Overzichtkaart (waar is mijn buurtje)
+* Overzichtskaart (waar is mijn buurtje)
+* Contactgegevens buurt contactpersoon
+* Overzicht van evenementen (kalender op de website van de wijk)
 * Enige statistische data over de buurt (wie woont daar en wat zijn dat voor soort mensen)
-* Overzicht van evenementen (kalender)
 
 [Leefbaarheidsalliantie](https://www.leefbaarheidsalliantie.nl/)
 
