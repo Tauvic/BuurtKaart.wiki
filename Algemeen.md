@@ -1,4 +1,8 @@
-De opzet is om een systeem te ontwikkelen waarmee je zelf een BuurtKaart kan maken. We maken hiervoor gebruik van QGIS een gratis opensource GIS systeem dat eenvoudig op elke computer te installeren is.
+De BuurtKaart helpt vrijwilligers om hum leefomgeving in kaart te brengen en te verbeteren.
+
+De opzet is om een systeem te ontwikkelen waarmee je zelf een BuurtKaart kan maken. Het systeem moet gemakkelijk te gebruiken zijn.
+In principe selecteer je je gemeente drukt op een knop en de data word ingeladen en voorbewerkt.
+We maken hiervoor gebruik van QGIS een gratis opensource GIS systeem dat eenvoudig op elke computer te installeren is.
 
 # Hoe gaat dit werken
 
