@@ -1,9 +1,11 @@
 Verkeersongevallen:
 * Oorzaken
+* Kansberekening: ongevallen en verkeersintensiteit
 * Gevolgen: impact e=1/2mv2
 * Objectieve en subjectieve metingen
 * Geregistreerde verkeersongevallen
 * Verkeerskundige maatregelen
+* Economische afwegingen
 * Preventieve maatregelen: voorlichting, onderwijs
 * Handhaving
 
