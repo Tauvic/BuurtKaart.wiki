@@ -1,5 +1,5 @@
 Inhoud:
-* [Algemeen](https://github.com/Tauvic/BuurtKaart/wiki/Algemeen)
+* [Algemeen](https://github.com/Tauvic/BuurtKaart/wiki/Home)
 * Projecten:
   * [Speelterreinen](https://github.com/Tauvic/BuurtKaart/wiki/Project-speelterreinen)
   * [Buurtjes](https://github.com/Tauvic/BuurtKaart/wiki/Buurtjes)
