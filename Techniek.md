@@ -9,6 +9,7 @@
 * Installeer plugins:
   * QuickOSM (importeer uit OpenStreetMap)
   * Append Features to Layer (ETL workflow)
+  * QGIS2Web
 
 ## Git hub
 
