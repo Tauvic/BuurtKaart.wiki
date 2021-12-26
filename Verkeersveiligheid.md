@@ -11,6 +11,9 @@ Verkeersongevallen:
 * Preventieve maatregelen: voorlichting, onderwijs
 * Handhaving
 
+
+Kennis: SWOV, VVN, ANWB, Fietsersbond
+
 Wat kunnen wij hier mee?
 
 Meer lezen:
