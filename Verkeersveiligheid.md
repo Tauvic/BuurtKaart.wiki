@@ -16,7 +16,9 @@ Kennis: SWOV, VVN, ANWB, Fietsersbond
 
 Snelheidsmeting Telraam
 
-Wat kunnen wij hier mee?
+Hoe gaat de gemeente om met verkeersveiligheid? Graag een uitleg vanuit de gemeente hoe zij werken en over welke informatie zij beschikken.
+
+Wat kunnen wij als burger hier mee? Wat kunnen we zelf doen.
 
 Meer lezen:
 * [Via.nl en Bliq Data](https://www.bliq.report/nl-NL/NLD/2021_06/2_1511/1_61009235#52.2995/5.6236/11.1844)
