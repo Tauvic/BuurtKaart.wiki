@@ -1,6 +1,6 @@
 Inventarisatie begaanbaarheid stoepen
 
-* Behoefte (ouderen, gehandicapten, rollator, scootmobiel & rolstoel, iedereen)
+* Behoefte (ouderen, gehandicapten, slechtzienden, rollator, scootmobiel & rolstoel, iedereen)
 * Kwaliteitscriteria (normen CROW, normen gemeente)
 
 Losse tegels, Scheef aflopend, onkruid en bladeren maakt glad.
