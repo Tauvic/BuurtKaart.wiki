@@ -4,7 +4,7 @@ Verkeersongevallen:
 * Gevolgen: impact e=1/2mv2
 * Objectieve en subjectieve metingen
 * Geregistreerde verkeersongevallen
-* Verkeerskundige maatregelen
+* Verkeerskundige maatregelen (weg inrichting, borden, drempels)
 * Economische afwegingen
 * Preventieve maatregelen: voorlichting, onderwijs
 * Handhaving
