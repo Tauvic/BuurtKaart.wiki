@@ -3,8 +3,9 @@ Verkeersongevallen:
 * Kansberekening: ongevallen en verkeersintensiteit
 * Gevolgen: impact e=1/2mv2
 * Objectieve en subjectieve metingen
-* Geregistreerde verkeersongevallen
-* Meldpunt Veilig Verkeer (VVN)
+  * Geregistreerde verkeersongevallen (BRON Open Data)
+  * Meldpunt Veilig Verkeer (VVN)
+  * Enquêtes
 * Verkeerskundige maatregelen (weg inrichting, borden, drempels)
 * Economische afwegingen
 * Preventieve maatregelen: voorlichting, onderwijs
