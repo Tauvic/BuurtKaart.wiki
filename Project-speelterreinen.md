@@ -8,9 +8,9 @@ We willen een overzicht van de speelterreinen, de kwaliteit en de bereikbaarheid
 Vragen en informatie behoefte:
 * waar zijn speelterreinen en voor welke doelgroep (0-6, 6-12, 12-17 jaar)
 * wat is de kwaliteit van een speelterrein (wat is er te doen, veiligheid)
-* zijn de speelterreinen goed en eerlijk verdeeld over de gemeente gemeten in aantal, oppervlakte en financiële waarde
+* zijn de speelterreinen goed en gelijkmatig verdeeld over de gemeente gemeten in aantal, oppervlakte en financiële waarde.
 * hoe is de bereikbaarheid voor kinderen (hoeveel hebben wel/geen toegang)
-* hoe kunnen we de situatie goed en efficiënt verbeteren als dat nodig blijkt te zijn
+* hoe kunnen we de situatie en efficiënt verbeteren als dat nodig blijkt te zijn
 
 Wat we nodig denken te hebben:
 * Overzichtskaart met de locaties van speelterreinen en hun kenmerken
