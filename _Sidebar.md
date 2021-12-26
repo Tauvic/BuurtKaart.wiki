@@ -6,7 +6,8 @@ Inhoud:
     * [Zwerfvuil opruimen](https://github.com/Tauvic/BuurtKaart/wiki/Zwerfvuil)
   * Voorzieningen
     * [Speelterreinen](https://github.com/Tauvic/BuurtKaart/wiki/Project-speelterreinen)
-    * Hondenuitlaatplekken (pro memorie)
+    * Bankjes & afvalbakken
+    * Hondenuitlaatplekken
     * Parkeerplaatsen
   * Veiligheid & toegankelijkheid
     * [Verkeersveiligheid](https://github.com/Tauvic/BuurtKaart/wiki/Verkeersveiligheid)
