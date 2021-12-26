@@ -25,6 +25,10 @@ Kennis: SWOV, VVN, ANWB, Fietsersbond
 
 Snelheidsmeting Telraam
 
+Voorspelling model verkeersveiligheid Rotterdam.
+
+Verkeer simulatie modellen (doorstroming)
+
 Hoe gaat de gemeente om met verkeersveiligheid? Graag een uitleg vanuit de gemeente hoe zij werken en over welke informatie zij beschikken.
 
 Wat kunnen wij als burger hier mee? Wat kunnen we zelf doen.
