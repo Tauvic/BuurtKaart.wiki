@@ -3,6 +3,7 @@ Inhoud:
 * Projecten:
   * Organisatie & diensten
     * [Buurtjes](https://github.com/Tauvic/BuurtKaart/wiki/Buurtjes)
+    * Meldingen (klachten, ideeën)
     * [Zwerfvuil opruimen](https://github.com/Tauvic/BuurtKaart/wiki/Zwerfvuil)
   * Voorzieningen
     * [Speelterreinen](https://github.com/Tauvic/BuurtKaart/wiki/Project-speelterreinen)
