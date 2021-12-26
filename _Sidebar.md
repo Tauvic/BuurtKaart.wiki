@@ -14,6 +14,6 @@ Inhoud:
   * Veiligheid & toegankelijkheid
     * [Verkeersveiligheid](https://github.com/Tauvic/BuurtKaart/wiki/Verkeersveiligheid)
     * [Begaanbare stoepen](https://github.com/Tauvic/BuurtKaart/wiki/Begaanbare-stoepen)
-    * [Veilig routes](https://github.com/Tauvic/BuurtKaart/wiki/Veilige-routes)
+    * [Veilige routes](https://github.com/Tauvic/BuurtKaart/wiki/Veilige-routes)
 * [Techniek](https://github.com/Tauvic/BuurtKaart/wiki/Techniek)
 * [TO-DO en ideeën](https://github.com/Tauvic/BuurtKaart/wiki/TO-DO---Idee%C3%ABn-lijst)
