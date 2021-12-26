@@ -12,6 +12,9 @@ Verkeersongevallen:
 * Handhaving (politie, gegevens aanhouding en boetes)
 
 
+
+Weg categorisering
+Belangrijke routes (origin, destination)
 Kennis: SWOV, VVN, ANWB, Fietsersbond
 
 Snelheidsmeting Telraam
