@@ -10,7 +10,7 @@ Inhoud:
     * Hondenuitlaatplekken
     * Bankjes & picknicktafels
     * Afvalbakken
-    * Parkeerplaatsen
+    * Parkeerruimte
   * Veiligheid & toegankelijkheid
     * [Verkeersveiligheid](https://github.com/Tauvic/BuurtKaart/wiki/Verkeersveiligheid)
     * [Begaanbare stoepen](https://github.com/Tauvic/BuurtKaart/wiki/Begaanbare-stoepen)
