@@ -9,7 +9,7 @@ Verkeersongevallen:
 * Verkeerskundige maatregelen (weg inrichting, borden, drempels)
 * Economische afwegingen
 * Preventieve maatregelen: voorlichting, onderwijs
-* Handhaving
+* Handhaving (politie, gegevens aanhouding en boetes)
 
 
 Kennis: SWOV, VVN, ANWB, Fietsersbond
