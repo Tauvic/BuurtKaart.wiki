@@ -1,3 +1,7 @@
+
+
+https://tauvicr.wordpress.com/2021/08/04/verkeersveiligheid-in-mijn-buurt-en-wat-je-er-zelf-aan-kan-doen/
+
 Verkeersongevallen:
 * Oorzaken
 * Kansberekening: ongevallen en verkeersintensiteit
