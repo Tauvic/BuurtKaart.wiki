@@ -2,6 +2,8 @@
 
 https://tauvicr.wordpress.com/2021/08/04/verkeersveiligheid-in-mijn-buurt-en-wat-je-er-zelf-aan-kan-doen/
 
+Reactief versus pro actief beleid.
+
 Verkeersongevallen:
 * Oorzaken
 * Kansberekening: ongevallen en verkeersintensiteit
