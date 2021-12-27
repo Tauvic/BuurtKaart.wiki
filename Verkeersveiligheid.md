@@ -24,6 +24,8 @@ Wat speelt er rond verkeersongevallen:
 * Risico analyse en afwegingen (gemeente, beschikbaar budget, prioriteiten, impact op de leefbaarheid en verkeersdoorstroming oftewel economie)
 
 
+*De meeste slachtoffers vallen op wegen met een maximumsnelheid van 50 kilometer per uur.*
+
 Hoe gaat de gemeente om met verkeersveiligheid? Graag een uitleg vanuit de gemeente hoe zij werken (beleid) en over welke informatie zij beschikken.
 
 Wat kunnen wij als burger hier mee? Wat kunnen we zelf doen.
