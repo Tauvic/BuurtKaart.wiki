@@ -139,3 +139,5 @@ Referenties:
 * [Handleiding bij Rotterdamse norm](http://spelenenbewegen.nl/wp-content/uploads/2016/04/Handleiding-Rotterdamse-norm-Buitenspeelruimte_def.pdf)
 * [Beweeg vriendelijke omgeving - Gemeente Rotterdam](pdf)
 * [Beleidsplan Leusden](https://lokaleregelgeving.overheid.nl/CVDR653095/1)
+*[Speelruimteplan
+2018 - 2027 Gorinchem](Pdf)
