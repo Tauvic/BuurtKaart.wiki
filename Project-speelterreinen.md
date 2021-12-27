@@ -6,7 +6,7 @@ We willen een overzicht van de speelterreinen, de kwaliteit en de bereikbaarheid
 <img src="https://tauvicr.files.wordpress.com/2021/11/qgis_buurtkaart.png" align="right" width="50%" alt="Overzichtkaart">
 
 Vragen en informatie behoefte:
-* waar zijn speelterreinen en voor welke doelgroep (0-6, 6-12, 12-17 jaar)
+* waar zijn speelterreinen en voor welke doelgroep (0-5, 6-11, 12-18 jaar)
 * wat is de kwaliteit van een speelterrein (wat is er te doen, veiligheid)
 * zijn de speelterreinen goed en gelijkmatig verdeeld over de gemeente gemeten in aantal, oppervlakte en financiële waarde.
 * hoe is de bereikbaarheid voor kinderen (hoeveel hebben wel/geen toegang)
