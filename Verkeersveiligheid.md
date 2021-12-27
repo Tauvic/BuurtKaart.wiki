@@ -20,25 +20,19 @@ Wat speelt er rond verkeersongevallen:
   * Verkeerskundige maatregelen (weg inrichting, borden, drempels)
   * Preventieve maatregelen: voorlichting, onderwijs
   * Handhaving (politie, gegevens aanhouding en boetes)
+* Wie hebben kennis en ervaring: SWOV, VVN, ANWB, Fietsersbond
 * Afwegingen (gemeente, beschikbaar budget, prioriteiten, impact op de leefbaarheid en verkeersdoorstroming oftewel economie)
 
 
-Weg categorisering
-Belangrijke routes (origin, destination)
-
-Wie hebben kennis en ervaring: SWOV, VVN, ANWB, Fietsersbond
-
-Snelheidsmeting Telraam
-
-Voorspelling model verkeersveiligheid Rotterdam.
-
-Verkeer simulatie modellen (doorstroming)
-
-Hoe gaat de gemeente om met verkeersveiligheid? Graag een uitleg vanuit de gemeente hoe zij werken en over welke informatie zij beschikken.
+Hoe gaat de gemeente om met verkeersveiligheid? Graag een uitleg vanuit de gemeente hoe zij werken (beleid) en over welke informatie zij beschikken.
 
 Wat kunnen wij als burger hier mee? Wat kunnen we zelf doen.
 
 Hoe ervaren wij een weg? Als gebruiker van de weg. Als oversteker (lopend, fiets). Maak een overzicht vanuit dit perspectief.
+
+Kaarten:
+* Overzicht infrastructuur: wegen, maximum snelheden, drempels en andere maatregelen
+* Overzicht verkeersongevallen [VVN kaart](https://participatiepunt.vvn.nl/kaart)
 
 Meer lezen:
 * [Via.nl en Bliq Data](https://www.bliq.report/nl-NL/NLD/2021_06/2_1511/1_61009235#52.2995/5.6236/11.1844)
@@ -48,5 +42,12 @@ Meer lezen:
 * [Kijk op de wijk](https://xtnt.nl/kijk-op-de-wijk/)
 * [Apeldoorn Analyse verkeersveiligheid in onze wijk, 
  gebaseerd op ongevallen en meldingen.](link pdf)
-
 * https://storymaps.arcgis.com/stories/f48c1bb27142422b8e551dec3d3ee466
+
+
+Rommelbak:
+* Weg categorisering
+* Belangrijke routes (origin, destination)
+* Snelheidsmeting Telraam
+* Voorspelling model verkeersveiligheid Rotterdam.
+* Verkeer simulatie modellen (doorstroming)
