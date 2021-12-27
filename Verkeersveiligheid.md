@@ -3,7 +3,7 @@ Inlezen met:
 * Afstudeer scriptie: [Verkeersveiligheid Beter Benutten](https://tauvicr.files.wordpress.com/2021/12/novi-verkeersacademie-michel-van-dijk-verkeersveiligheid-beter-benutten.pdf)
 * Blog artikel: [Verkeersveiligheid in mijn buurt en wat je er zelf aan kan doen](https://tauvicr.wordpress.com/2021/08/04/verkeersveiligheid-in-mijn-buurt-en-wat-je-er-zelf-aan-kan-doen/)
 
->Reactief versus pro actief beleid. Moeten we ons voorbereiden of is het beter te wachten op voldoende ongevallen en er genoeg argumenten zijn om de maatregelen en kosten te rechtvaardigen. Maar bedenk ongevallen kosten ook geld, en wie betaald dat dan? Uiteindelijk draait het allemaal om geld.
+>Reactief versus pro actief beleid. Moeten we ons voorbereiden of is het beter te wachten op voldoende ongevallen en er genoeg argumenten zijn om de maatregelen en kosten te rechtvaardigen. Maar bedenk ongevallen kosten ook geld, en wie betaald dat dan? Uiteindelijk draait het allemaal om het maken van keuzes op basis van prioriteiten en geld.
 
 
 Wat speelt er rond verkeersongevallen:
@@ -37,6 +37,21 @@ Kaarten:
 Risico = aantal ongevallen / weggebruik
 
 Vaak zijn er in jouw omgeving toch relatief weinig geregistreerde ongevallen. Of is de verkeersintensiteit hoog waardoor het risico naar beneden gaat. Risico word altijd relatief gemeten en dat is niet in het voordeel van het slachtoffer.
+
+Landelijke cijfers over snelheidsovertredingen in Nederland
+. Het aandeel snelheidsovertreders varieert sterk. 
+
+Uit snelheidsmetingen van enkele wegbeheerders op 
+wegen buiten de bebouwde kom (provinciale wegen in Drenthe, Fryslân en Zeeland), blijkt dat 
+gemiddeld circa 30% van de voertuigen de limiet overschrijdt, maar percentages van rond de 80% zijn 
+geen uitzondering. Ook op wegen binnen de bebouwde kom zijn aandelen overtreders van boven de 
+80% geen uitzondering. Het aandeel overtreders op een weg hangt vooral samen met de 
+geloofwaardigheid van de limiet, de verkeersintensiteit en het handhavingsniveau (bron: SWOV).
+In de provincie Zeeland reed tussen 2015 en 2017 gemiddeld 22% van de automobilisten op harder dan 
+is toegestaan op de Zeeuwse provinciale wegen. Op 36 van de 40 telpunten overschreed minimaal 10% 
+van de automobilisten de snelheidslimiet. Op 5 van deze 36 telpunten reed meer dan 30% harder dan 
+de limiet. In de nacht, tussen 23.00-05.00 uur, overtrad bijna 50% van de automobilisten de snelheid 
+(bron: SWOV).
 
 Meer lezen:
 * [Via.nl en Bliq Data](https://www.bliq.report/nl-NL/NLD/2021_06/2_1511/1_61009235#52.2995/5.6236/11.1844)
