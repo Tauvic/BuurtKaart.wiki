@@ -26,6 +26,9 @@ Wat speelt er rond verkeersongevallen:
 
 *De meeste slachtoffers vallen op wegen met een maximumsnelheid van 50 kilometer per uur.*
 
+Gebruik de safety performance index. Daarmee kan de gemeente proactief wegvlakken analyseren zonder op ongelukken te hoeven wachten.
+[Risicoanalyses verkeersveiligheid - Voordat er slachtoffers vallen](https://vng.nl/artikelen/risicoanalyses-verkeersveiligheid-voordat-er-slachtoffers-vallen)
+
 Hoe gaat de gemeente om met verkeersveiligheid? Graag een uitleg vanuit de gemeente hoe zij werken (beleid) en over welke informatie zij beschikken.
 
 Wat kunnen wij als burger hier mee? Wat kunnen we zelf doen.
