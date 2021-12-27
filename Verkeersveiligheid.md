@@ -20,12 +20,13 @@ Wat speelt er rond verkeersongevallen:
   * Verkeerskundige maatregelen (weg inrichting, borden, drempels)
   * Preventieve maatregelen: voorlichting, onderwijs
   * Handhaving (politie, gegevens aanhouding en boetes)
-* Afwegingen (beschikbaar budget, impact op de verkeersdoorstroming oftewel economie)
+* Afwegingen (gemeente, beschikbaar budget, prioriteiten, impact op de leefbaarheid en verkeersdoorstroming oftewel economie)
 
 
 Weg categorisering
 Belangrijke routes (origin, destination)
-Kennis: SWOV, VVN, ANWB, Fietsersbond
+
+Wie hebben kennis en ervaring: SWOV, VVN, ANWB, Fietsersbond
 
 Snelheidsmeting Telraam
 
