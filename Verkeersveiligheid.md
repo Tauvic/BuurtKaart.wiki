@@ -1,22 +1,26 @@
 
+Inlezen met:
+* Afstudeer scriptie: [Verkeersveiligheid Beter Benutten](https://tauvicr.files.wordpress.com/2021/12/novi-verkeersacademie-michel-van-dijk-verkeersveiligheid-beter-benutten.pdf)
+* Blog artikel: [Verkeersveiligheid in mijn buurt en wat je er zelf aan kan doen](https://tauvicr.wordpress.com/2021/08/04/verkeersveiligheid-in-mijn-buurt-en-wat-je-er-zelf-aan-kan-doen/)
 
-https://tauvicr.wordpress.com/2021/08/04/verkeersveiligheid-in-mijn-buurt-en-wat-je-er-zelf-aan-kan-doen/
+>Reactief versus pro actief beleid. Moeten we ons voorbereiden of is het beter te wachten op voldoende ongevallen en er genoeg argumenten zijn om de maatregelen en kosten te rechtvaardigen. Maar bedenk ongevallen kosten ook geld, en wie betaald dat dan? Uiteindelijk draait het allemaal om geld.
 
-Reactief versus pro actief beleid.
 
-Verkeersongevallen:
-* Oorzaken
-* Kansberekening: ongevallen en verkeersintensiteit
-* Gevolgen: impact e=1/2mv2
+Wat speelt er rond verkeersongevallen:
+* Het ongeval zelf
+  * Oorzaken (mechanisch probleem, het weer, de weg, niet opletten, grove nalatigheid)
+  * Kansberekening: de relatie tussen ongevallen en verkeersintensiteit
+  * Gevolgen: natuurkunde => impact e=1/2mv2 oftewel een zwaar vervoervoermiddel met hogere snelheid veroorzaakt meer impact
+  * Persoonlijke gevolgen: elk ongeval komt altijd hard aan.
 * Objectieve en subjectieve metingen
   * Geregistreerde verkeersongevallen (BRON Open Data)
   * Meldpunt Veilig Verkeer (VVN)
   * Enquêtes
-* Verkeerskundige maatregelen (weg inrichting, borden, drempels)
-* Economische afwegingen
-* Preventieve maatregelen: voorlichting, onderwijs
-* Handhaving (politie, gegevens aanhouding en boetes)
-
+* Wat kan je er aan doen
+  * Verkeerskundige maatregelen (weg inrichting, borden, drempels)
+  * Preventieve maatregelen: voorlichting, onderwijs
+  * Handhaving (politie, gegevens aanhouding en boetes)
+* Afwegingen (beschikbaar budget, impact op de verkeersdoorstroming oftewel economie)
 
 
 Weg categorisering
