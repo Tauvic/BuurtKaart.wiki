@@ -82,6 +82,30 @@ Speeltoestellen zijn die voorzieningen in de formele speelruimte die specifiek v
 
 Speeldruk is het aantal kinderen op een speelterrein
 
+Hoofd- of Grote inspectie 
+
+ Frequentie : éénmaal per jaar. 
+
+ Uitvoering door : gespecialiseerd inspectiebedrijf. 
+Doel : volledige visuele en technische inspectie op basis van de C.E.N. 
+normen en het handboek ‘Veiligheid van Speeltoestellen en 
+valondergronden”. Dit is de meest intensieve en gedetailleerde 
+inspectie. 
+ Registratie : in speelbeheersysteem. 
+
+Functionele inspectie 
+ Frequentie : tweemaal per jaar. 
+ Uitvoering door : gespecialiseerd inspectiebedrijf. 
+Doel : controleren staat van onderhoud van de speeltoestellen en 
+inspectie van valondergronden op slijtage. 
+ Registratie : in speelbeheersysteem. 
+
+Visuele inspectie 
+Frequentie : ca. 6 maal per jaar. 
+Uitvoering door : medewerkers van de wijkteams. 
+Doel : globale inspectie van zichtbare gebreken en/of vervuiling. 
+Registratie : geen
+
 ## Doelgroepen
 
 Speelterreinen worden gebruikt door kinderen van verschillende leeftijden. Deze worden meestal ingedeeld in de volgende cohorten:
