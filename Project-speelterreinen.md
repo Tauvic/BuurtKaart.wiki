@@ -80,6 +80,8 @@ Speelaanleidingen zijn objecten die niet specifiek voor het spelen geplaatst zij
 
 Speeltoestellen zijn die voorzieningen in de formele speelruimte die specifiek voor het spelen geplaatst zijn en gemaakt zijn voor een bepaalde speelmogelijkheid.
 
+Speeldruk is het aantal kinderen op een speelterrein
+
 ## Doelgroepen
 
 Speelterreinen worden gebruikt door kinderen van verschillende leeftijden. Deze worden meestal ingedeeld in de volgende cohorten:
