@@ -83,6 +83,16 @@ Daarnaast zou je nog een doelgroep of kenmerk toegankelijk voor gehandicapten ku
 
 Wat is een leefgebied
 
+# Normen
+
+Soorten normen: afstand, oppervlakte
+
+* Rotterdamse norm
+* Leidse norm
+* Jantje beton norm
+
+Leiden, Saskia van Hoore-Engels. Rekenmodel informele speelruimte,  de speelplekkenrichtlijn, speelruimterichtlijn
+
 ## Kaart lagen
 
 De kaart bestaat uit een aantal kaartlagen. De volgorde is van belang voor een goede visualisatie.
