@@ -70,9 +70,9 @@ Beschrijving:
 ## Doelgroepen
 
 Speelterreinen worden gebruikt door kinderen van verschillende leeftijden. Deze worden meestal ingedeeld in de volgende cohorten:
-* 0-6 jaar
-* 6-12 jaar
-* 12-17 jaar
+* 0-5 jaar
+* 6-11 jaar
+* 12-18 jaar
 
 Daarnaast zou je nog een doelgroep of kenmerk toegankelijk voor gehandicapten kunnen onderkennen. Die heb ik op dit moment nog niet opgenomen.
 
