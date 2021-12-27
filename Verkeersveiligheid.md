@@ -21,7 +21,7 @@ Wat speelt er rond verkeersongevallen:
   * Preventieve maatregelen: voorlichting, onderwijs
   * Handhaving (politie, gegevens aanhouding en boetes)
 * Wie hebben kennis, ervaring en wie kunnen je echt helpen: SWOV, CROW, ANWB, VVN, Fietsersbond
-* Afwegingen (gemeente, beschikbaar budget, prioriteiten, impact op de leefbaarheid en verkeersdoorstroming oftewel economie)
+* Risico analyse en afwegingen (gemeente, beschikbaar budget, prioriteiten, impact op de leefbaarheid en verkeersdoorstroming oftewel economie)
 
 
 Hoe gaat de gemeente om met verkeersveiligheid? Graag een uitleg vanuit de gemeente hoe zij werken (beleid) en over welke informatie zij beschikken.
