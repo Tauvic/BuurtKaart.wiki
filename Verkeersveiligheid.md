@@ -20,7 +20,7 @@ Wat speelt er rond verkeersongevallen:
   * Verkeerskundige maatregelen (weg inrichting, borden, drempels)
   * Preventieve maatregelen: voorlichting, onderwijs
   * Handhaving (politie, gegevens aanhouding en boetes)
-* Wie hebben kennis en ervaring: SWOV, VVN, ANWB, Fietsersbond
+* Wie hebben kennis, ervaring en wie kunnen je echt helpen: SWOV, CROW, ANWB, VVN, Fietsersbond
 * Afwegingen (gemeente, beschikbaar budget, prioriteiten, impact op de leefbaarheid en verkeersdoorstroming oftewel economie)
 
 
@@ -33,6 +33,10 @@ Hoe ervaren wij een weg? Als gebruiker van de weg. Als oversteker (lopend, fiets
 Kaarten:
 * Overzicht infrastructuur: wegen, maximum snelheden, drempels en andere maatregelen
 * Overzicht verkeersongevallen [VVN kaart](https://participatiepunt.vvn.nl/kaart)
+
+Risico = aantal ongevallen / weggebruik
+
+Vaak zijn er in jouw omgeving toch relatief weinig geregistreerde ongevallen. Of is de verkeersintensiteit hoog waardoor het risico naar beneden gaat. Risico word altijd relatief gemeten en dat is niet in het voordeel van het slachtoffer.
 
 Meer lezen:
 * [Via.nl en Bliq Data](https://www.bliq.report/nl-NL/NLD/2021_06/2_1511/1_61009235#52.2995/5.6236/11.1844)
