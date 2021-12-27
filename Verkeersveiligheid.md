@@ -14,6 +14,7 @@ Wat speelt er rond verkeersongevallen:
   * Persoonlijke gevolgen: elk ongeval komt altijd hard aan.
 * Objectieve en subjectieve metingen
   * Geregistreerde verkeersongevallen (BRON Open Data)
+  * Informatie van de politie (hoe vaak zijn er overtredingen in een bepaalde straat, helaas niet openbaar beschikbaar)
   * Meldpunt Veilig Verkeer (VVN)
   * Enquêtes
 * Wat kan je er aan doen
