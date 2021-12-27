@@ -94,3 +94,9 @@ De onderste laag is de achtergrond gebaseerd op OpenStreetMap.
   * OnbegroeidTerreindeel ??? (zand, tegels, braakliggend)
 * Gebied_1
 * OpenStreetMap
+
+
+Referenties:
+* [Handboek spelen met ruimte](https://vng.nl/files/vng/handboekspelenmetruimte.pdf)
+* [Handleiding bij Rotterdamse norm](http://spelenenbewegen.nl/wp-content/uploads/2016/04/Handleiding-Rotterdamse-norm-Buitenspeelruimte_def.pdf)
+* [Beweeg vriendelijke omgeving - Gemeente Rotterdam](pdf)
