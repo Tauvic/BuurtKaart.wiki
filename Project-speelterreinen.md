@@ -69,13 +69,18 @@ Beschrijving:
 * De meest voorkomende vorm is een vlak (we hebben de omtrek in kaart gebracht en daarmee de locatie en oppervlakte)
 * De meest uitgebreide vorm zijn meerdere speelvlakken die bij elkaar in de buurt liggen. Denk hierbij aan een speelterrein doorsneden door een weg, pad of water. Dit is dan toch één speelterrein omdat we dat zo willen zien en er daarom één naam aan geven.
 
+Bij speelruimte wordt onderscheid gemaakt tussen speelaanleidingen en speeltoestellen.
+
+Speelaanleidingen zijn objecten die niet specifiek voor het spelen geplaatst zijn, maar een scala aan speelmogelijkheden bieden in de informele en formele speelruimte.
+
+Speeltoestellen zijn die voorzieningen in de formele speelruimte die specifiek voor het spelen geplaatst zijn en gemaakt zijn voor een bepaalde speelmogelijkheid.
 
 ## Doelgroepen
 
 Speelterreinen worden gebruikt door kinderen van verschillende leeftijden. Deze worden meestal ingedeeld in de volgende cohorten:
-* 0-5 jaar
-* 6-11 jaar
-* 12-18 jaar
+* 0-5 jaar (kinderen)
+* 6-11 jaar (jeugd)
+* 12-18 jaar (jongeren)
 
 Daarnaast zou je nog een doelgroep of kenmerk toegankelijk voor gehandicapten kunnen onderkennen. Die heb ik op dit moment nog niet opgenomen.
 
