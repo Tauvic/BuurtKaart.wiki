@@ -3,7 +3,9 @@ Inventarisatie begaanbaarheid stoepen
 * Behoefte (ouderen, gehandicapten, slechtzienden, rollator, scootmobiel & rolstoel, iedereen)
 * Kwaliteitscriteria (normen CROW, normen gemeente)
 
-Losse tegels, Scheef aflopend, onkruid en bladeren maakt glad.
+Obstakels (fietsen, palen), Losse tegels, Scheef aflopend, onkruid en bladeren maakt glad.
+
+Bespeelbare stoepen (3meter breed)
 
 Zelf doen: bladeren opvegen, strooien.
 
