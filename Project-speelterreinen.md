@@ -41,10 +41,22 @@ De meeste data is openbaar en te downloaden. De informatie over speelterreinen i
 
 # Begrippen en definities
 
+
+## Bespeelbare ruimte
+
+Met informele speelruimte wordt de ruimte aangeduid waar de doelgroep woont, verblijft, en (veilig) kan spelen, zoals de straat, de stoep, het plantsoen en het water, maar waar geen specifieke speeltoestellen staan.
+
+Met formele speelruimte wordt de ruimte aangeduid die specifiek en exclusief is ingericht voor ontmoeten, bewegen en spelen (de plekken met voorzieningen).
+
+
+Onder bespeelbaar groen verstaan we: bomenlanen, bosplantsoenen met een 
+kruidenlaag of een natuurlijke ondergrond, grasvegetatie (incl. niet maaien en gazon), 
+paden door de begroeiing, greppels in het gras, halfverharding en vlonders.
+
 ## Speelterrein
 
 Wat is een speelterrein en wat is van belang
-* Speelterrein is plek waar je kan spelen 
+* Speelterrein is formeel ingerichte plek waar je kan spelen 
 * De locatie is belangrijk en het oppervlak
 * Hoe gaan we om met minimale speelterrein beschrijving
 * Hoe complex kan een speelterrein zijn?
@@ -53,6 +65,7 @@ Beschrijving:
 * De eenvoudigste vorm is een punt locatie zonder vorm en oppervlakte nul (we nemen dan een cirkel van 3 meter rond een verondersteld speeltoestel)
 * De meest voorkomende vorm is een vlak (we hebben de omtrek in kaart gebracht en daarmee de locatie en oppervlakte)
 * De meest uitgebreide vorm zijn meerdere speelvlakken die bij elkaar in de buurt liggen. Denk hierbij aan een speelterrein doorsneden door een weg, pad of water. Dit is dan toch één speelterrein omdat we dat zo willen zien en er daarom één naam aan geven.
+
 
 ## Doelgroepen
 
