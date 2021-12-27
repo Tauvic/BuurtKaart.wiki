@@ -52,6 +52,11 @@ Onder bespeelbaar groen verstaan we: bomenlanen, bosplantsoenen met een
 kruidenlaag of een natuurlijke ondergrond, grasvegetatie (incl. niet maaien en gazon), 
 paden door de begroeiing, greppels in het gras, halfverharding en vlonders.
 
+Vragen:
+* Hoe bepaal niet wat bespeelbaar is en wat niet?
+* In hoeverre is formele speelruimte uitwisselbaar met informele speelruimte.
+
+Lezen:
 * [Speelruimte scan](https://www.speelplan.nl/tools/speelruimtescan/)
 * [Met weinig geld bespeelbare ruimte maken](https://www.slideshare.net/VVJvzw/sessie-12-met-weinig-geld-bespeelbare-ruimte-maken-presentatie)
 * [Part2 weinig geld 💰](https://www.slideshare.net/VVJvzw/sessie-12-met-weinig-geld-bespeelbare-ruimte-maken-hindernisparcours-genk)
