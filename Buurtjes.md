@@ -7,7 +7,7 @@ Met elkaar zorg je er voor dat het gezellig en netjes in je buurt is. Een aantal
 
 De sportievelingen gaan samen bewegen en de bourgondiërs drinken met elkaar iets aan het buurtbankje.
 
-Om kosten te besparen worden kranten en tijdschriften gedeeld, wordt op elkaars kinderen gepast en is voor sommigen een deelauto een goed alternatief voor een eigen ‘karretje’.
+Om kosten te besparen worden kranten en tijdschriften gedeeld, wordt op elkaars kinderen gepast en is voor sommigen een deelauto een goed alternatief voor een eigen ‘karretje’. (Tekst: Wijkvereniging Ermelo-West)
 
 # Wat hebben we nodig
 
