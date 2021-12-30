@@ -16,6 +16,7 @@ Om kosten te besparen worden kranten en tijdschriften gedeeld, wordt op elkaars 
 * Overzicht van evenementen (kalender op de website van de wijk)
 * Enige statistische data over de buurt (wie woont daar en wat zijn dat voor soort mensen)
 
+www.buurtjes.nl
 
 [Leefbaarheidsalliantie](https://www.leefbaarheidsalliantie.nl/)
 
