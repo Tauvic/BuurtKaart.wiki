@@ -44,6 +44,11 @@ Risico = aantal ongevallen / weggebruik
 
 Vaak zijn er in jouw omgeving toch relatief weinig geregistreerde ongevallen. Of is de verkeersintensiteit hoog waardoor het risico naar beneden gaat. Risico word altijd relatief gemeten en dat is niet in het voordeel van het slachtoffer.
 
+Problemen:
+* Te hoge snelheid
+* Veiligheid bij het oversteken. [Veiligheid van enkele typen oversteek-
+voorzieningen in stedelijke gebieden](https://www.swov.nl/en/publication/veiligheid-van-enkele-typen-oversteekvoorzieningen-stedelijke-gebieden)
+
 Landelijke cijfers over snelheidsovertredingen in Nederland
 . Het aandeel snelheidsovertreders varieert sterk. 
 
