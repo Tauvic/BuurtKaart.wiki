@@ -49,6 +49,10 @@ Problemen:
 * Veiligheid bij het oversteken. [Veiligheid van enkele typen oversteek-
 voorzieningen in stedelijke gebieden](https://www.swov.nl/en/publication/veiligheid-van-enkele-typen-oversteekvoorzieningen-stedelijke-gebieden)
 
+Conflict observatie 
+https://dtvconsultants.nl/producten-en-diensten/conflictobservatie/
+
+
 Landelijke cijfers over snelheidsovertredingen in Nederland
 . Het aandeel snelheidsovertreders varieert sterk. 
 
