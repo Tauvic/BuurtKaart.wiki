@@ -1,16 +1,17 @@
 De BuurtKaart helpt vrijwilligers om hun leefomgeving in kaart te brengen en te verbeteren.
 
-De opzet is om een systeem te ontwikkelen waarmee je zelf een BuurtKaart kan maken. Het systeem moet gemakkelijk te gebruiken zijn.
-In principe selecteer je je gemeente drukt op een knop en de data word ingeladen en voorbewerkt.
-We maken hiervoor gebruik van QGIS een gratis opensource GIS systeem dat eenvoudig op elke computer te installeren is.
+De opzet is om een systeem te ontwikkelen waarmee je zelf een BuurtKaart kan maken. Het systeem moet gemakkelijk te gebruiken zijn voor iedereen. Het is gratis en kan worden doorontwikkeld met hulp van vrijwilligers. We maken hiervoor gebruik van QGIS een gratis opensource GIS systeem dat eenvoudig op elke computer te installeren is.
+
+Het systeem werkt eenvoudig. Geef je gemeente op, de data word ingeladen, voorbewerkt en klaargezet.
+Vervolgens maak je zelf overzichten. 
 
 # Hoe gaat dit werken
 
 * Lees je in op dit onderwerp (zie links naar artikelen)
 * Zet een werkgroepje op met vrijwilligers
 * Breng je buurt in kaart (verzamel informatie van de gemeente, loop rond en noteer)
-* De BuurtKaart genereerd niet alleen kaarten maar ook analyses, lijsten en overzichten
-* Gebruik deze informatie als argumentatie om de leefbaarheid te verbeteren (overleg met de gemeente).
+* Met de BuurtKaart maak je thematische kaarten maar ook analyses, lijsten en rapportages.
+* Gebruik deze informatie als argumentatie om de leefbaarheid te verbeteren (schrijf artikelen in de krant, , start activiteiten, praat met de politiek, overleg met de gemeente).
 * Maak kaarten van de voorzieningen en faciliteiten en deel deze met buurtbewoners via de wijk website ([wikie](https://github.com/Tauvic/BuurtKaart/wiki))
 * Deel deze informatie op OpenStreetMap zodat ook anderen Apps en Web toepassingen kunnen ontwikkelen
 
