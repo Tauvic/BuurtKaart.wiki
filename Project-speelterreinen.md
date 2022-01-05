@@ -161,7 +161,7 @@ De onderste laag is de achtergrond gebaseerd op OpenStreetMap.
 Referenties:
 * [Handboek spelen met ruimte](https://vng.nl/files/vng/handboekspelenmetruimte.pdf)
 * [Handleiding bij Rotterdamse norm](http://spelenenbewegen.nl/wp-content/uploads/2016/04/Handleiding-Rotterdamse-norm-Buitenspeelruimte_def.pdf)
-* [Beweeg vriendelijke omgeving - Gemeente Rotterdam](pdf)
+* [Beweeg vriendelijke omgeving - Gemeente Rotterdam](https://www.kennisbanksportenbewegen.nl/?file=2864&m=1422883257&action=file.download)
 * [Beleidsplan Leusden](https://lokaleregelgeving.overheid.nl/CVDR653095/1)
-* [Speelruimteplan
-2018 - 2027 Gorinchem](Pdf)
+* [Speelruimteplan 2018 - 2027 Gorinchem](https://www.gorinchem.nl/files/2018-09/Speelruimteplan%20Gorinchem.pdf)
+* [Kenniscentrum buitenspelen speelruimte.nl](https://speelruimte.nl)
