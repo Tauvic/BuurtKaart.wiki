@@ -70,6 +70,7 @@ de limiet. In de nacht, tussen 23.00-05.00 uur, overtrad bijna 50% van de automo
 
 Meer lezen:
 * [Van achteromkijken naar risicogestuurd werken](https://www.mobiliteitsplatform.nl/artikel/van-achteromkijken-naar-risicogestuurd-werken)
+* [Veiligheid van enkele typen oversteekvoorzieningen in stedelijke gebieden - Analyse van ongevallengegevens en gedragswaarnemingen](https://www.swov.nl/en/publication/veiligheid-van-enkele-typen-oversteekvoorzieningen-stedelijke-gebieden)
 * [Via.nl en Bliq Data](https://www.bliq.report/nl-NL/NLD/2021_06/2_1511/1_61009235#52.2995/5.6236/11.1844)
 * [Afstudeerscriptie: Verkeersveiligheid Beter Benutten
 ](pdf)
