@@ -5,7 +5,7 @@ De opzet is om een systeem te ontwikkelen waarmee je zelf een BuurtKaart kan mak
 Het systeem werkt eenvoudig. Geef je gemeente op, de data word ingeladen, voorbewerkt en klaargezet.
 Vervolgens maak je zelf overzichten. 
 
-# Hoe gaat dit werken
+# Hoe te beginnen
 
 * Lees je in op dit onderwerp (zie links naar artikelen)
 * Zet een werkgroepje op met vrijwilligers
