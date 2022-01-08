@@ -11,7 +11,8 @@ Inhoud:
     * Bankjes & picknicktafels
     * Afvalbakken
     * Parkeerruimte
-  * Veiligheid & toegankelijkheid
+  * Recreatie & milieu
+  * Verkeer & veiligheid
     * [Verkeersveiligheid](https://github.com/Tauvic/BuurtKaart/wiki/Verkeersveiligheid)
     * [Begaanbare stoepen](https://github.com/Tauvic/BuurtKaart/wiki/Begaanbare-stoepen)
     * [Veilige routes](https://github.com/Tauvic/BuurtKaart/wiki/Veilige-routes)
