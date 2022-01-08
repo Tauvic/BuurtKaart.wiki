@@ -18,5 +18,7 @@ Om kosten te besparen worden kranten en tijdschriften gedeeld, wordt op elkaars 
 
 www.buurtjes.nl
 
+https://umap.openstreetmap.fr/en/
+
 [Leefbaarheidsalliantie](https://www.leefbaarheidsalliantie.nl/)
 
