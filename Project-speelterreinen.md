@@ -60,6 +60,7 @@ Lezen:
 * [Speelruimte scan](https://www.speelplan.nl/tools/speelruimtescan/)
 * [Met weinig geld bespeelbare ruimte maken](https://www.slideshare.net/VVJvzw/sessie-12-met-weinig-geld-bespeelbare-ruimte-maken-presentatie)
 * [Part2 weinig geld 💰](https://www.slideshare.net/VVJvzw/sessie-12-met-weinig-geld-bespeelbare-ruimte-maken-hindernisparcours-genk)
+* [Data analyse van speelruimte gebruik](https://www.stad-en-groen.nl/article/32839/data-analyse-van-ruimtegebruik)
 
 ## Speelterrein
 
