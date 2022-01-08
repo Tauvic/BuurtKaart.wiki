@@ -12,6 +12,8 @@ Inhoud:
     * Afvalbakken
     * Parkeerruimte
   * Recreatie & milieu
+    * Functionele belevingsroute [link](https://omgeving.vlaanderen.be/gfb-trajecten-in-uw-stad-of-gemeente)
+    * Energietransitie
   * Verkeer & veiligheid
     * [Verkeersveiligheid](https://github.com/Tauvic/BuurtKaart/wiki/Verkeersveiligheid)
     * [Begaanbare stoepen](https://github.com/Tauvic/BuurtKaart/wiki/Begaanbare-stoepen)
