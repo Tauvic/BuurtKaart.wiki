@@ -1,6 +1,8 @@
 
 Bronnen:
 
+https://geonovum.github.io/IMGeo-objectenhandboek/imgeo-object
+
 |Naam|Omschrijving|url|
 |--|--|--|
 |Verkeersongevallen|In deze kaartlaag worden de verkeersongevallen in Nederland vanaf 2003 weergegeven. De data in deze laag is afkomstig van het Bestand geRegistreerde Ongevallen Nederland (BRON). |https://services.arcgis.com/nSZVuSZjHpEZZbRo/arcgis/rest/services/Verkeersongevallen/FeatureServer|
