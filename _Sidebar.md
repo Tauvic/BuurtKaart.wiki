@@ -1,5 +1,6 @@
 Inhoud:
 * [Algemeen](https://github.com/Tauvic/BuurtKaart/wiki/Home)
+* [Databronnen](https://github.com/Tauvic/BuurtKaart/wiki/Databronnen)
 * Projecten:
   * Organisatie & diensten
     * [Buurtjes](https://github.com/Tauvic/BuurtKaart/wiki/Buurtjes)
