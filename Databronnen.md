@@ -1,0 +1,9 @@
+
+Bronnen:
+
+|Naam|Omschrijving|url|
+|--|--|--|
+| BGT Verkeersborden (NDW)| Deze service bevat de verkeersborden uit de Nationale Databank Wegverkeersgegevens (NDW). De service bevat een visualisatie van het bord op basis van de RVV-code en informatie over de locatie en de plaatsing en zijde van het bord.| https://services.arcgis.com/nSZVuSZjHpEZZbRo/arcgis/rest/services/Verkeersborden_NDW/FeatureServer|
+|BGT - straatmeubilair|Deze weblaag geeft de punten uit de BGT-laag 'straatmeubilair' weer.|https://basisregistraties.arcgisonline.nl/arcgis/rest/services/BGT/BGT_objecttypen/FeatureServer/13|
+|BGT - paal| Deze weblaag geeft de vlakken uit de BGT-laag 'paal' weer. Deze laag bevat onder meer de volgende objecten: * Afsluitpaal * Lichtmast * Verkeersbordpaal |https://basisregistraties.arcgisonline.nl/arcgis/rest/services/BGT/BGT_objecttypen/FeatureServer/10|
+|BGT - bak|Deze weblaag geeft de punten uit de BGT-laag 'bak' weer. Deze laag bevat onder meer de volgende objecten: Afvalbakken, Containers, Bloembakken|https://basisregistraties.arcgisonline.nl/arcgis/rest/services/BGT/BGT_objecttypen/FeatureServer/4|
