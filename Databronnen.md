@@ -3,6 +3,8 @@ Bronnen:
 
 https://geonovum.github.io/IMGeo-objectenhandboek/imgeo-object
 
+Inspiratie: https://hollandskroon.incijfers.nl/dashboard
+
 ![Wegprofiel](https://geonovum.github.io/IMGeo-objectenhandboek/media/8eeffe79b8eac59b938801ebe9da837b.jpg)
 
 |Naam|Omschrijving|url|
