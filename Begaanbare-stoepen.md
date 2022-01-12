@@ -10,15 +10,22 @@ Inventarisatie begaanbaarheid stoepen
 
 # Databronnen
 
-* BGT - Wegdeel
+* BGT - [Wegdeel](https://geonovum.github.io/IMGeo-objectenhandboek/wegdeel)
+* BGT - [Wegdeel voetpad](https://geonovum.github.io/IMGeo-objectenhandboek/wegdeel#voetpad)
+* BGT - [Wegdeel voetpad op trap](https://geonovum.github.io/IMGeo-objectenhandboek/wegdeel#voetpad-op-trap)
 * BGT - Vegetatieobject
+
+![Wegdeel](https://geonovum.github.io/IMGeo-objectenhandboek/media/8eeffe79b8eac59b938801ebe9da837b.jpg)
 
 Stoepen zijn terug te vinden in de gemeente data BGT-Wegdeel. Daar heten het voetpaden.
 Er zijn twee types:
 * Voetpad
 * Voetpad op trap
 
-![Wegdeel](https://geonovum.github.io/IMGeo-objectenhandboek/media/8eeffe79b8eac59b938801ebe9da837b.jpg)
+![Plantvlak](https://geonovum.github.io/IMGeo-objectenhandboek/media/b8edd1f50f5bd873ede0b97d10c109e3.jpg)
+
+Plantvak met boomspiegel is geen BGT inhoud want het is < 5 m2, A loopt door.
+
 
 https://www.amsterdam.nl/stelselpedia/bgt-index/handboek-inwinnen/bgt-objectenhandboek/wegdeel-functie/voetpad/
 
