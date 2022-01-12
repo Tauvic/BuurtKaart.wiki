@@ -28,6 +28,7 @@ Er zijn twee types:
 
 Plantvak met boomspiegel is geen BGT inhoud want het is < 5 m2, A loopt door.
 
+https://docs.geostandaarden.nl/imgeo/def-pr-IMGeo-20200908/
 
 https://www.amsterdam.nl/stelselpedia/bgt-index/handboek-inwinnen/bgt-objectenhandboek/wegdeel-functie/voetpad/
 
