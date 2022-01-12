@@ -2,6 +2,9 @@
 
 Inventarisatie begaanbaarheid stoepen, voetpaden en trappen
 
+In een ideale omgeving kunnen voetgangers met of zonder rollator / rolstoel overal makkelijk komen.
+De stoepen zijn recht, schoon, ijs en onkruid vrij en de tegels liggen netjes.
+
 * Behoefte (ouderen, gehandicapten, slechtzienden, rollator, scootmobiel & rolstoel, iedereen)
 * Blinden relieftegels en geleidelijnen
 * Voor trappen: handrails en fietsgoot
@@ -10,7 +13,7 @@ Inventarisatie begaanbaarheid stoepen, voetpaden en trappen
 * Bespeelbare stoepen (3meter breed)
 * Zelf doen: bladeren opvegen, strooien.
 
-# Databronnen
+# Bronnen
 
 * BGT - [Wegdeel](https://geonovum.github.io/IMGeo-objectenhandboek/wegdeel)
 * BGT - [Wegdeel voetpad](https://geonovum.github.io/IMGeo-objectenhandboek/wegdeel#voetpad)
@@ -24,6 +27,7 @@ Er zijn twee types:
 * Voetpad
 * Voetpad op trap
 
+Op het voetpad kunnen obstakels staan zoals fietsen, afvalbakken, bomen en lichtpunten. Deze kunnen de doorgang belemmeren.
 ![Plantvlak](https://geonovum.github.io/IMGeo-objectenhandboek/media/b8edd1f50f5bd873ede0b97d10c109e3.jpg)
 
 Plantvak met boomspiegel is geen BGT inhoud want het is < 5 m2, A loopt door.
