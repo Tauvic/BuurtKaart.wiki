@@ -1,6 +1,14 @@
 
 Bronnen:
 
+# OpenStreetMap
+
+* https://www.openstreetmap.org/
+* https://resultmaps.neis-one.org/
+
+
+# BGT via ArcGIS
+
 https://geonovum.github.io/IMGeo-objectenhandboek/imgeo-object
 
 Inspiratie: https://hollandskroon.incijfers.nl/dashboard
