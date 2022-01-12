@@ -9,10 +9,10 @@ Inhoud:
   * Voorzieningen
     * [Speelterreinen](https://github.com/Tauvic/BuurtKaart/wiki/Project-speelterreinen)
     * Hondenuitlaatplekken
-    * Bankjes & picknicktafels
-    * Afvalbakken
+    * Straatmeubilair Bankjes, picknicktafels, afvalbakken
     * Parkeerruimte
   * Recreatie & milieu
+    * [Bomen](https://github.com/Tauvic/BuurtKaart/wiki/Bomen)
     * Functionele belevingsroute [link](https://omgeving.vlaanderen.be/gfb-trajecten-in-uw-stad-of-gemeente)
     * Energietransitie
   * Verkeer & veiligheid
