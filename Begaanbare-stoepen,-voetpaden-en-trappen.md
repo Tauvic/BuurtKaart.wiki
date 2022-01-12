@@ -1,8 +1,10 @@
 # Doel 
 
-Inventarisatie begaanbaarheid stoepen
+Inventarisatie begaanbaarheid stoepen, voetpaden en trappen
 
 * Behoefte (ouderen, gehandicapten, slechtzienden, rollator, scootmobiel & rolstoel, iedereen)
+* Blinden relieftegels en geleidelijnen
+* Voor trappen: handrails en fietsgoot
 * Kwaliteitscriteria (normen CROW, normen gemeente)
 * Obstakels (bomen, fietsen, palen), Losse tegels, Scheef aflopend, onkruid en bladeren maakt glad.
 * Bespeelbare stoepen (3meter breed)
