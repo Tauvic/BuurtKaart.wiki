@@ -6,6 +6,7 @@ Functioneel
 
 Techniek
 * Optimalisatie speelterreinen: Doe meer met minder
+* PedCatch.com: pedestrian catchment walkability
 * Slimme ideeën uit Rotterdam: https://github.com/orgs/kennisloods/repositories
 * [3D Map](https://osmbuildings.org/?lat=52.29539&lon=5.60393&zoom=15.1&tilt=45&rotation=-12)
 * Geluidoverlast QGIS: opeNoise plugin
