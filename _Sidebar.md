@@ -13,6 +13,7 @@ Inhoud:
     * Parkeerruimte
   * Recreatie & milieu
     * [Bomen](https://github.com/Tauvic/BuurtKaart/wiki/Bomen)
+    * [Onkruid](https://github.com/Tauvic/BuurtKaart/wiki/Onkruid)
     * Functionele belevingsroute [link](https://omgeving.vlaanderen.be/gfb-trajecten-in-uw-stad-of-gemeente)
     * Energietransitie
   * Verkeer & veiligheid
