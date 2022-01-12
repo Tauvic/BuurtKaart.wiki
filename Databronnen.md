@@ -12,7 +12,14 @@ Zo kan het ook, innovatieve gemeentes:
 * https://www.openstreetmap.org/
 * https://resultmaps.neis-one.org/
 
-# BGT via ArcGIS
+# BGT
+
+## BGT via PDOK
+
+https://app.pdok.nl/lv/bgt/download-viewer/
+PDOK Services Plugin
+
+## BGT via ArcGIS
 
 https://geonovum.github.io/IMGeo-objectenhandboek/imgeo-object
 
