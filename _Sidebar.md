@@ -18,6 +18,7 @@ Inhoud:
   * Verkeer & veiligheid
     * [Verkeersveiligheid](https://github.com/Tauvic/BuurtKaart/wiki/Verkeersveiligheid)
     * [Begaanbare stoepen, voetpaden en trappen](https://github.com/Tauvic/BuurtKaart/wiki/Begaanbare-stoepen,-voetpaden-en-trappen)
+    * Gladheid (Zout strooien, bladeren, waarom hier en niet daar)
     * [Veilige routes](https://github.com/Tauvic/BuurtKaart/wiki/Veilige-routes)
 * [Techniek](https://github.com/Tauvic/BuurtKaart/wiki/Techniek)
 * [TO-DO en ideeën](https://github.com/Tauvic/BuurtKaart/wiki/TO-DO---Idee%C3%ABn-lijst)
