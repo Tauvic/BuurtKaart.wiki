@@ -1,7 +1,11 @@
 
 Bronnen:
 
-# Inspiratie: https://hollandskroon.incijfers.nl/dashboard
+# Inspiratie: 
+
+Zo kan het ook, innovatieve gemeentes:
+* https://hollandskroon.incijfers.nl/dashboard
+* https://data.amsterdam.nl/
 
 # OpenStreetMap
 
