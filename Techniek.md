@@ -10,6 +10,9 @@
   * QuickOSM (importeer uit OpenStreetMap)
   * Append Features to Layer (ETL workflow)
   * QGIS2Web
+  * BGT Import plugin Marco Duiker
+  * CityJson plugin TU Delft
+
 
 ## Git hub
 
