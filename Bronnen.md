@@ -14,16 +14,19 @@ Zo kan het ook, innovatieve gemeentes:
 
 # BGT
 
-## BGT via PDOK
-
-https://app.pdok.nl/lv/bgt/download-viewer/
-PDOK Services Plugin
-
-## BGT via ArcGIS
-
 https://geonovum.github.io/IMGeo-objectenhandboek/imgeo-object
 
 ![Wegprofiel](https://geonovum.github.io/IMGeo-objectenhandboek/media/8eeffe79b8eac59b938801ebe9da837b.jpg)
+
+## BGT via PDOK
+
+Proces: 
+* selecteer gebied: https://app.pdok.nl/lv/bgt/download-viewer/
+* Selecteer lagen. 
+* Download zip file. 
+* Lees met BGT Import plugin
+
+## BGT via ArcGIS
 
 |Naam|Omschrijving|url|
 |--|--|--|
