@@ -8,7 +8,6 @@ Bronnen:
 * https://www.openstreetmap.org/
 * https://resultmaps.neis-one.org/
 
-
 # BGT via ArcGIS
 
 https://geonovum.github.io/IMGeo-objectenhandboek/imgeo-object
@@ -26,3 +25,11 @@ https://geonovum.github.io/IMGeo-objectenhandboek/imgeo-object
 |BGT - onbegroeid terreindeel|Deze weblaag geeft de vlakken uit de BGT-laag 'onbegroeid terreindeel' weer. Deze laag bevat onder meer de volgende objecten: Verharding, Onverhard terrein, Zand |[ArcGIS](https://basisregistraties.arcgisonline.nl/arcgis/rest/services/BGT/BGT_objecttypen/FeatureServer/49)|
 |BGT - ondersteunend wegdeel|Deze weblaag geeft de vlakken uit de BGT-laag 'ondersteunend wegdeel' weer. Deze laag bevat onder meer de volgende objecten: Berm, Verkeerseiland |[ArcGIS](https://basisregistraties.arcgisonline.nl/arcgis/rest/services/BGT/BGT_objecttypen/FeatureServer/46)|
 |BGT - wegdeel|Deze weblaag geeft de vlakken uit de BGT-laag 'wegdeel' weer. Deze laag bevat onder meer de volgende objecten: Voetpad, Rijbaan lokale weg, Parkeervlak |[ArcGIS](https://basisregistraties.arcgisonline.nl/arcgis/rest/services/BGT/BGT_objecttypen/FeatureServer/45)|
+
+# IMBOR
+
+IMBOR ondersteunt bij opzet en vulling van beheersystemen
+In het IMBOR zijn landelijke afspraken gemaakt over de objectgegevens voor het beheer van de openbare ruimte. Het is daarmee een belangrijk hulpmiddel dat beheerders ondersteunt bij de opzet en vulling van hun beheersystemen, zoals voor wegbeheer en groenbeheer.
+
+https://www.crow.nl/thema-s/management-openbare-ruimte/imbor/over-imbor
+
