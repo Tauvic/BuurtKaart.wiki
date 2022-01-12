@@ -1,6 +1,8 @@
 
 Bronnen:
 
+# Inspiratie: https://hollandskroon.incijfers.nl/dashboard
+
 # OpenStreetMap
 
 * https://www.openstreetmap.org/
@@ -10,8 +12,6 @@ Bronnen:
 # BGT via ArcGIS
 
 https://geonovum.github.io/IMGeo-objectenhandboek/imgeo-object
-
-Inspiratie: https://hollandskroon.incijfers.nl/dashboard
 
 ![Wegprofiel](https://geonovum.github.io/IMGeo-objectenhandboek/media/8eeffe79b8eac59b938801ebe9da837b.jpg)
 
