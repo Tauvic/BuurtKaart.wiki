@@ -1,13 +1,28 @@
+# Doel 
+
 Inventarisatie begaanbaarheid stoepen
 
 * Behoefte (ouderen, gehandicapten, slechtzienden, rollator, scootmobiel & rolstoel, iedereen)
 * Kwaliteitscriteria (normen CROW, normen gemeente)
+* Obstakels (bomen, fietsen, palen), Losse tegels, Scheef aflopend, onkruid en bladeren maakt glad.
+* Bespeelbare stoepen (3meter breed)
+* Zelf doen: bladeren opvegen, strooien.
 
-Obstakels (fietsen, palen), Losse tegels, Scheef aflopend, onkruid en bladeren maakt glad.
+# Databronnen
 
-Bespeelbare stoepen (3meter breed)
+* BGT - Wegdeel
+* BGT - Vegetatieobject
 
-Zelf doen: bladeren opvegen, strooien.
+Stoepen zijn terug te vinden in de gemeente data BGT-Wegdeel. Daar heten het voetpaden.
+Er zijn twee types:
+* Voetpad
+* Voetpad op trap
+
+![Wegdeel](https://geonovum.github.io/IMGeo-objectenhandboek/media/8eeffe79b8eac59b938801ebe9da837b.jpg)
+
+https://www.amsterdam.nl/stelselpedia/bgt-index/handboek-inwinnen/bgt-objectenhandboek/wegdeel-functie/voetpad/
+
+ 
 
 Lezen:
 * [ANBO "Stoep en straat toegankelijk in alle fasen"](https://mensenstraat.nl/wp-content/uploads/2014/03/anbo-straat2008stoep36geheel.pdf)
