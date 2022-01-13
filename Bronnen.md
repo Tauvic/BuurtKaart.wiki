@@ -12,6 +12,11 @@ Zo kan het ook, innovatieve gemeentes:
 * https://www.openstreetmap.org/
 * https://resultmaps.neis-one.org/
 
+# 3D Basisvoorziening
+
+* https://www.kadaster.nl/zakelijk/producten/geo-informatie/3d-producten/3d-basisvoorziening
+* https://3d.kadaster.nl/basisvoorziening-3d/
+
 # BGT
 
 https://geonovum.github.io/IMGeo-objectenhandboek/imgeo-object
