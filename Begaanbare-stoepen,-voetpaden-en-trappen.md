@@ -24,7 +24,7 @@ Met vrijwilligers inventariseer je de situatie hierbij kan je gebruik maken van 
 
 * Bepaal de aandachtspunten en normen (Zie ANBO of CROW normen)
 * Bepaal waar je gaat schouwen (waar de behoefte het grootst is)
-* Inventariseren van de situatie (gebruik hiervoor QField)
+* Inventariseren van de situatie (gebruik hiervoor QField zie [Veldonderzoek](https://github.com/Tauvic/BuurtKaart/wiki/Inventarisatie#Veldonderzoek))
   * rapportage per loopvlakdeel (peildatum en bevindingen)
   * vastleggen op de kaart voor analyse en rapportage
 * Evalueren (hoe staat het er bij)
