@@ -1,3 +1,5 @@
-
+<img src="https://tauvicr.files.wordpress.com/2022/01/buurtschouw-scaled-1.jpg" width="50%" align="right">
 
 De buurtschouw is een instrument dat kan bijdragen aan het verbeteren van toegankelijkheid en andere kwaliteitsaspecten van de openbare ruimte. De gemeente organiseert een buurtschouw aan de hand van signalen en meldingen van omwonenden. Samen maken zij een ronde door de buurd. Zo krijgen zij een beeld wat en waar in de buurt deze thematiek een rol speelt. Er is momenteel nog veel onbekendheid in de stad over de mogelijkheden van de buurtschouw. Raadsleden ontvangen nog regelmatig klachten over zaken in de openbare ruimte die geen beleidsmatige wijzigingen bevatten maar vaak te maken hebben met beheer en onderhoud. De vraag die nu opkomt is hoe de buurtschouw opnieuw vorm gegeven zou kunnen worden. Hierbij aansluitend bij de behoeften in de verschillende wijken.
+
+De wijkvereniging kan natuurlijk ook zelf een buurtschouw organiseren. Met de BuurtKaart in de hand loop je door de buurt en toont wat goed is en wat verbetering behoeft.
