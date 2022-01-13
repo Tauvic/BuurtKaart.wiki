@@ -7,6 +7,7 @@ Functioneel
 * BAG (niet Bach dus)
 
 Techniek
+* Zoek een echt super coole map applicatie liefst met 3D en VR rondkijk mogelijkheden
 * Optimalisatie speelterreinen: Doe meer met minder
 * PedCatch.com: pedestrian catchment walkability
 * Slimme ideeën uit Rotterdam: https://github.com/orgs/kennisloods/repositories
