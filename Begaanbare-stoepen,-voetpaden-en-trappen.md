@@ -40,6 +40,11 @@ Veel informatie over stoepen is te vinden in de openbare BGT data van de gemeent
 * BGT - [Wegdeel voetpad op trap](https://geonovum.github.io/IMGeo-objectenhandboek/wegdeel#voetpad-op-trap)
 * BGT - Vegetatieobject
 
+En daarnaast is er nog OpenStreetMap die geeft veel informatie over wegen, voetpadden en trappen. 
+
+De gemeente geeft hier alleen data over de infrastructuur maar geen informatie over de kwaliteitsaspecten zoals onkruid op de stoep. 
+Met OpenStreetMap kan je aan een voetpad bepaalde aspecten toevoegen zoals de toegankelijkheid voor rolstoel (wheelchair). Er is een makkelijke App beschikbaar voor inventariseren genaamd [StreetComplete](https://wiki.openstreetmap.org/wiki/StreetComplete).
+
 ![Wegdeel](https://geonovum.github.io/IMGeo-objectenhandboek/media/8eeffe79b8eac59b938801ebe9da837b.jpg)
 
 Stoepen zijn terug te vinden in de gemeente data BGT-Wegdeel. Daar heten het voetpaden.
