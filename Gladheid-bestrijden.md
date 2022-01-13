@@ -1,4 +1,4 @@
-
+<img src="https://veluwefm.nl/wp-content/uploads/2017/11/zout-strooien-strooiroutes-winterperiode-sneeuw-gladheid-1.png" width="50%" align="right"/>
 
 https://www.ermelo.nl/parkeren-en-verkeer/gladheid-bestrijden
 
