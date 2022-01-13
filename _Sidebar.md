@@ -2,8 +2,8 @@ Inhoud:
 * [Algemeen](https://github.com/Tauvic/BuurtKaart/wiki/Home)
   * [Bronnen](https://github.com/Tauvic/BuurtKaart/wiki/Bronnen)
   * [Inventarisatie](https://github.com/Tauvic/BuurtKaart/wiki/Inventarisatie)
-  * [Buurtschouw](https://github.com/Tauvic/BuurtKaart/wiki/Buurtschouw)
   * [Kaart maken](https://github.com/Tauvic/BuurtKaart/wiki/Kaart-maken)
+  * [Buurtschouw](https://github.com/Tauvic/BuurtKaart/wiki/Buurtschouw)
 * Thema's en projecten:
   * Organisatie & diensten
     * [Buurtjes](https://github.com/Tauvic/BuurtKaart/wiki/Buurtjes)
