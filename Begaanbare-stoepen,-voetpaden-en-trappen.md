@@ -25,9 +25,13 @@ Met vrijwilligers inventariseer je de situatie hierbij kan je gebruik maken van 
 
 * Bepaal de aandachtspunten en normen (Zie ANBO of CROW normen)
 * Bepaal waar je gaat schouwen (waar de behoefte het grootst is)
-* Inventariseren van de situatie (dit kan even duren)
+* Inventariseren van de situatie (gebruik hiervoor QField)
+  * rapportage per loopvlakdeel (peildatum en bevindingen)
+  * vastleggen op de kaart voor analyse en rapportage
 * Evalueren (hoe staat het er bij)
-* Terugkoppelen van de situatie (zet het op de kaart en meld het aan de gemeente)
+* Terugkoppelen van de situatie
+   * zet de begaanbaarheid van stoepen op de buurtkaart (informeer bewoners, motivatie vrijwilligers)
+   * meld het aan de gemeente (zodat deze waar nodig actie kan ondernemen)
 
 # Bronnen
 
