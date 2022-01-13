@@ -1,7 +1,7 @@
 # Waarom Inventarisatie begaanbaarheid stoepen, voetpaden en trappen
 <img src="https://tauvicr.files.wordpress.com/2022/01/img_7240web400.jpg" width="50%" align="right"/>
 
-In een ideale omgeving kunnen alle voetgangers zowel jong en oud, met of zonder kinderwagen / rollator / rolstoel overal makkelijk komen.
+In een ideale omgeving kunnen alle voetgangers zowel jong en oud, met of zonder kinderwagen / rollator / [rolstoel](https://wiki.openstreetmap.org/wiki/Key:wheelchair) overal makkelijk komen.
 De stoepen zijn recht, schoon, er ligt geen afval, fietsen staan netjes geparkeerd in de beugels.
 Bomen staan niet in de weg en houden hun wortels netjes bij zich.
 Het oppervlak is makkelijk te belopen en rollator vriendelijk, is ijs en onkruid vrij, de tegels liggen netjes.
@@ -10,8 +10,8 @@ En oversteken van de straat is geen probleem, de randen zijn zo ingericht dat je
 
 Aandachtspunten:
 * Behoefte (ouderen, gehandicapten, slechtzienden, rollator, scootmobiel & rolstoel, iedereen)
-* Blinden relieftegels en geleidelijnen
-* Voor trappen: handrails en fietsgoot
+* Blinden [relieftegels en geleidelijnen](https://wiki.openstreetmap.org/wiki/Key:tactile_paving)
+* Voor [trappen](https://wiki.openstreetmap.org/wiki/Tag:highway%3Dsteps): handrails en fietsgoot
 * Obstakels (bomen, fietsen, palen), Losse tegels, Scheef aflopend, onkruid en bladeren maakt glad.
 * Bespeelbare stoepen (3meter breed zie [speelterreinen](https://github.com/Tauvic/BuurtKaart/wiki/Project-speelterreinen))
 * Kwaliteitscriteria (normen CROW, normen gemeente)
