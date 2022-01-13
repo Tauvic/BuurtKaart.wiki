@@ -11,11 +11,10 @@ Een inventaris is een lijst of een opsomming van voorwerpen op een bepaalde plaa
 
 # Veldonderzoek
 
-<img src="https://media-exp1.licdn.com/dms/image/C5612AQFAGcSBdLRM2Q/article-inline_image-shrink_1500_2232/0/1566506723727?e=1647475200&v=beta&t=5nhuu7fYUkXrKN2dAXagBnkyy9pUQBZbsniuM8Pn-Yc" width="50%" align="right">
-
-Verzamelen van informatie met QField dat informatie verzameld voor de QGIS applicatie. QField is een gratis App die je installeert op je smartphone. Vervolgens loop je door de buurt en registreerd allerlei informatie
-
-<img src="https://media-exp1.licdn.com/dms/image/C5612AQGCTn32RZt4Gg/article-inline_image-shrink_1500_2232/0/1566509110533?e=1647475200&v=beta&t=m8XanioWizQSy38BQDk--ed-s-S1-LZ-w69AvsbaICk" width="50%" align="right">
+|Beschrijving|Visueel|
+|--|--|
+|Verzamelen van informatie met QField dat informatie verzameld voor de QGIS applicatie. QField is een gratis App die je installeert op je smartphone. Thuis bereid je de inventarisatie voor en bepaal je welke soorten informatie door het veldteam moet worden ingezameld| <img src="https://media-exp1.licdn.com/dms/image/C5612AQFAGcSBdLRM2Q/article-inline_image-shrink_1500_2232/0/1566506723727?e=1647475200&v=beta&t=5nhuu7fYUkXrKN2dAXagBnkyy9pUQBZbsniuM8Pn-Yc" width="600px">|
+| Vervolgens loop je door de buurt en registreerd allerlei informatie. Je smartphone toont de kaart en je maakt foto's en voegt allerlei details toe| <img src="https://media-exp1.licdn.com/dms/image/C5612AQGCTn32RZt4Gg/article-inline_image-shrink_1500_2232/0/1566509110533?e=1647475200&v=beta&t=m8XanioWizQSy38BQDk--ed-s-S1-LZ-w69AvsbaICk"  width="600px">|
 
 QField demo video:
 
