@@ -14,7 +14,7 @@ Aandachtspunten:
 * Blinden relieftegels en geleidelijnen
 * Voor trappen: handrails en fietsgoot
 * Obstakels (bomen, fietsen, palen), Losse tegels, Scheef aflopend, onkruid en bladeren maakt glad.
-* Bespeelbare stoepen (3meter breed)
+* Bespeelbare stoepen (3meter breed zie [speelterreinen](https://github.com/Tauvic/BuurtKaart/wiki/Project-speelterreinen))
 * Kwaliteitscriteria (normen CROW, normen gemeente)
 * Zelf doen: bladeren opvegen, strooien.
 
