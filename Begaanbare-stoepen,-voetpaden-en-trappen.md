@@ -6,7 +6,7 @@ De stoepen zijn recht, schoon, er ligt geen afval, fietsen staan netjes geparkee
 Bomen staan niet in de weg en houden hun wortels netjes bij zich.
 Het oppervlak is makkelijk te belopen en rollator vriendelijk, is ijs en onkruid vrij, de tegels liggen netjes.
 Waar nodig zijn er voorzieningen voor blinden met relieftegels en geleidelijnen.
-En oversteken van de straat is geen probleem, de randen zijn zo ingericht dat je er gemakkelijk open en af kan met je rollator. 
+En oversteken van de straat is geen probleem, de [randen](https://wiki.openstreetmap.org/wiki/Key:kerb) zijn zo ingericht dat je er gemakkelijk open en af kan met je rollator. 
 
 Aandachtspunten:
 * Behoefte (ouderen, gehandicapten, slechtzienden, rollator, scootmobiel & rolstoel, iedereen)
