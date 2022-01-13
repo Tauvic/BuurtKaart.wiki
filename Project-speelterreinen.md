@@ -160,6 +160,7 @@ De onderste laag is de achtergrond gebaseerd op OpenStreetMap.
 
 
 Referenties:
+* [MapComplete speelterreinen kaart](https://mapcomplete.osm.be/playgrounds.html?z=18&lat=52.2952&lon=5.599737&language=nl#welcome)
 * [Handboek spelen met ruimte](https://vng.nl/files/vng/handboekspelenmetruimte.pdf)
 * [Handleiding bij Rotterdamse norm](http://spelenenbewegen.nl/wp-content/uploads/2016/04/Handleiding-Rotterdamse-norm-Buitenspeelruimte_def.pdf)
 * [Beweeg vriendelijke omgeving - Gemeente Rotterdam](https://www.kennisbanksportenbewegen.nl/?file=2864&m=1422883257&action=file.download)
