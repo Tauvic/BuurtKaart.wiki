@@ -20,5 +20,5 @@ Welke tools en skills heb je nodig:
 Om een kaart te maken heb je informatie nodig. Die zal je eerst moeten verzamelen tijdens de ontdekkingsreis. 
 In het eenvoudigste geval heb je de informatie al beschikbaar. Maar het kan ook zijn dat je die eerste met veel moeite moet verzamelen en bewerken tot deze geschikt is om op de kaart te zetten.
 
-* Snel een kaart maken: gebruik https://wiki.openstreetmap.org/wiki/UMap
-* Data uit diverse bronnen bij elkaar brengen en bewerken: gebruik QIGS
+* Snel een kaart maken: gebruik https://wiki.openstreetmap.org/wiki/UMap lees de [handleiding](https://wiki.openstreetmap.org/wiki/UMap/Guide)
+* Data uit diverse bronnen bij elkaar brengen en bewerken: gebruik [QIGS](https://www.qgis.org/en/site/)
