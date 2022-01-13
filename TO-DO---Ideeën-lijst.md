@@ -3,6 +3,7 @@ https://www.opendata-award.nl/
 
 Functioneel
 * Bereikbaarheid en stoepen (word aan gewerkt)
+* Doelgroepen (hoe krijgen we beter zicht op diverse doelgroepen, kinderen, jeugd, jongeren, ouderen)
 
 Techniek
 * Optimalisatie speelterreinen: Doe meer met minder
