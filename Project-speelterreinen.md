@@ -1,4 +1,4 @@
-# Speelterreinen
+# Waarom
 
 Speelterreinen zijn van belang voor kinderen om te kunnen spelen, maar ze kunnen ook dienen als ontmoetingsplaats voor volwassenen.
 We willen een overzicht van de speelterreinen, de kwaliteit en de bereikbaarheid voor kinderen.
