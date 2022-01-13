@@ -1,6 +1,5 @@
-# Waarom
-
-Inventarisatie begaanbaarheid stoepen, voetpaden en trappen
+# Waarom Inventarisatie begaanbaarheid stoepen, voetpaden en trappen
+<img src="https://tauvicr.files.wordpress.com/2022/01/img_7240web400.jpg" width="50%" align="right"/>
 
 In een ideale omgeving kunnen alle voetgangers zowel jong en oud, met of zonder kinderwagen / rollator / rolstoel overal makkelijk komen.
 De stoepen zijn recht, schoon, er ligt geen afval, fietsen staan netjes geparkeerd in de beugels.
