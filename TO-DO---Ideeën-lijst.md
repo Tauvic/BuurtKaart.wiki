@@ -2,7 +2,7 @@ https://www.opendata-award.nl/
 
 
 Functioneel
-* Bereikbaarheid en stoepen
+* Bereikbaarheid en stoepen (word aan gewerkt)
 
 Techniek
 * Optimalisatie speelterreinen: Doe meer met minder
