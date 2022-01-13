@@ -17,9 +17,11 @@ Verzamelen van informatie met QField dat informatie verzameld voor de QGIS appli
 
 <img src="https://media-exp1.licdn.com/dms/image/C5612AQGCTn32RZt4Gg/article-inline_image-shrink_1500_2232/0/1566509110533?e=1647475200&v=beta&t=m8XanioWizQSy38BQDk--ed-s-S1-LZ-w69AvsbaICk" width="50%" align="right">
 
-![Video](https://www.youtube.com/watch?v=GOe_8Hp3LXM)
+QField demo video:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/GOe_8Hp3LXM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![Everything Is AWESOME](https://img.youtube.com/vi/GOe_8Hp3LXM/0.jpg)](https://www.youtube.com/watch?v=GOe_8Hp3LXM "Everything Is AWESOME")
+
+
 
 
 
