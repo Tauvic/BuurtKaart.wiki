@@ -35,7 +35,8 @@ Met vrijwilligers inventariseer je de situatie hierbij kan je gebruik maken van 
 |Omgeving|BGT data |
 |--|--|
 |<img src="https://tauvicr.files.wordpress.com/2022/01/img_20220113_104405135.jpg" width="300"><img src="https://tauvicr.files.wordpress.com/2022/01/img_20220113_104456128-1.jpg" width="300">|<img src="https://tauvicr.files.wordpress.com/2022/01/bgt_informatie.png" width="600">|
-Link zie je de actuele situatie. Rechts de data van de gemeente. Niet elk detail vind je terug. De stoep is verlaagd, de tegels lopen af naar de weg. Maar omdat de hele stoep van tegels is zie je daar geen apart deel van terug in de BGT. Een apart betonnen verlaging zie je wel terug.
+
+Links zie je de actuele situatie. Rechts de data van de gemeente. Niet elk detail vind je terug. De stoep is verlaagd, de tegels lopen af naar de weg. Maar omdat de hele stoep van tegels is zie je daar geen apart deel van terug in de BGT. Een aparte betonnen verlaging op de kruising zie je wel terug.
 
 # Bronnen
 
