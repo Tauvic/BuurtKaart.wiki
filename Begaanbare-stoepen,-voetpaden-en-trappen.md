@@ -1,4 +1,4 @@
-# Doel 
+# Waarom
 
 Inventarisatie begaanbaarheid stoepen, voetpaden en trappen
 
