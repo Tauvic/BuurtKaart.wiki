@@ -27,7 +27,5 @@ We maken hiervoor gebruik van QGIS een gratis opensource GIS systeem dat eenvoud
 * De overzichten van deze en andere gemeentes kunnen gedeeld worden via een web dashboard (ArcGIS Online)
 
 
-https://mapcomplete.osm.be/playgrounds.html?z=18&lat=52.2952&lon=5.599737&language=nl#welcome
-
 
 
