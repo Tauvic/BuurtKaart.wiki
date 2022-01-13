@@ -1,5 +1,9 @@
 # Installatie
 
+## Leren van QGIS
+
+* [Geojuffie](https://www.youtube.com/channel/UCK-8xQf0cTHeJv5thJMBOYg/videos)
+
 ## Installatie op windows
 
 * Ga naar: https://www.qgis.org/nl/site/forusers/download.html
