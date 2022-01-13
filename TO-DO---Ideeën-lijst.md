@@ -9,6 +9,7 @@ Techniek
 * PedCatch.com: pedestrian catchment walkability
 * Slimme ideeën uit Rotterdam: https://github.com/orgs/kennisloods/repositories
 * [3D Map](https://osmbuildings.org/?lat=52.29539&lon=5.60393&zoom=15.1&tilt=45&rotation=-12)
+* [3D BAG](https://3dbag.nl/nl/viewer?rdx=169718.40561509575&rdy=478331.07882062445&ox=69.34465584304985&oy=144.3507584214414&oz=131.46075474356985)
 * https://www.kadaster.nl/zakelijk/producten/geo-informatie/3d-producten/3d-basisvoorziening
 * Geluidoverlast QGIS: opeNoise plugin
 * Emissie: QGIS Road Emission Calculator
