@@ -4,7 +4,7 @@
 In een ideale omgeving kunnen alle voetgangers zowel jong en oud, met of zonder kinderwagen / rollator / [rolstoel](https://wiki.openstreetmap.org/wiki/Key:wheelchair) overal makkelijk komen.
 De stoepen zijn recht, schoon, er ligt geen afval, fietsen staan netjes geparkeerd in de beugels.
 Bomen staan niet in de weg en houden hun wortels netjes bij zich.
-Het oppervlak is makkelijk te belopen en rollator vriendelijk, is ijs en onkruid vrij, de tegels liggen netjes.
+Het oppervlak is makkelijk te belopen en rollator vriendelijk, is [sneeuw](https://github.com/Tauvic/BuurtKaart/wiki/Gladheid-bestrijden) en onkruid vrij, de tegels liggen netjes.
 Waar nodig zijn er voorzieningen voor blinden met relieftegels en geleidelijnen.
 En oversteken van de straat is geen probleem, de [randen](https://wiki.openstreetmap.org/wiki/Key:kerb) zijn zo ingericht dat je er gemakkelijk open en af kan met je rollator. 
 
