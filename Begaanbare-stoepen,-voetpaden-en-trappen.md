@@ -20,7 +20,7 @@ Aandachtspunten:
 # Werkwijze
 
 Er zijn heel veel loopoppervlakten in de vorm van stoepen, voetpaden en trappen. Je zal een keuze moeten maken op basis van de behoefte en prioriteiten.
-Met vrijwilligers inventariseer je de situatie hierbij kan je gebruik maken van hulpmiddelen (camera, meetlint, waterpas, registratietools)
+Je kan bijvoorbeeld kijken waar veel ouderen wonen en waar belangrijke routes liggen naar veel gebruikte locaties. Met vrijwilligers inventariseer je de situatie hierbij kan je gebruik maken van hulpmiddelen (camera, meetlint, waterpas, registratietools)
 
 * Bepaal de aandachtspunten en normen (Zie ANBO of CROW normen)
 * Bepaal waar je gaat schouwen (waar de behoefte het grootst is)
