@@ -2,16 +2,32 @@
 
 Inventarisatie begaanbaarheid stoepen, voetpaden en trappen
 
-In een ideale omgeving kunnen voetgangers met of zonder rollator / rolstoel overal makkelijk komen.
-De stoepen zijn recht, schoon, ijs en onkruid vrij en de tegels liggen netjes.
+In een ideale omgeving kunnen alle voetgangers zowel jong en oud, met of zonder kinderwagen / rollator / rolstoel overal makkelijk komen.
+De stoepen zijn recht, schoon, er ligt geen afval, fietsen staan netjes geparkeerd in de beugels.
+Bomen staan niet in de weg en houden hun wortels netjes bij zich.
+Het oppervlak is makkelijk te belopen en rollator vriendelijk, is ijs en onkruid vrij, de tegels liggen netjes.
+Waar nodig zijn er voorzieningen voor blinden met relieftegels en geleidelijnen.
+En oversteken van de straat is geen probleem, de randen zijn zo ingericht dat je er gemakkelijk open en af kan met je rollator. 
 
+Aandachtspunten:
 * Behoefte (ouderen, gehandicapten, slechtzienden, rollator, scootmobiel & rolstoel, iedereen)
 * Blinden relieftegels en geleidelijnen
 * Voor trappen: handrails en fietsgoot
-* Kwaliteitscriteria (normen CROW, normen gemeente)
 * Obstakels (bomen, fietsen, palen), Losse tegels, Scheef aflopend, onkruid en bladeren maakt glad.
 * Bespeelbare stoepen (3meter breed)
+* Kwaliteitscriteria (normen CROW, normen gemeente)
 * Zelf doen: bladeren opvegen, strooien.
+
+# Werkwijze
+
+Er zijn heel veel loopoppervlakten in de vorm van stoepen, voetpaden en trappen. Je zal een keuze moeten maken op basis van de behoefte en prioriteiten.
+Met vrijwilligers inventariseer je de situatie hierbij kan je gebruik maken van hulpmiddelen (camera, meetlint, waterpas, registratietools)
+
+* Bepaal de aandachtspunten en normen (Zie ANBO of CROW normen)
+* Bepaal waar je gaat schouwen (waar de behoefte het grootst is)
+* Inventariseren van de situatie (dit kan even duren)
+* Evalueren (hoe staat het er bij)
+* Terugkoppelen van de situatie (zet het op de kaart en meld het aan de gemeente)
 
 # Bronnen
 
@@ -36,7 +52,7 @@ https://docs.geostandaarden.nl/imgeo/def-pr-IMGeo-20200908/
 
 https://www.amsterdam.nl/stelselpedia/bgt-index/handboek-inwinnen/bgt-objectenhandboek/wegdeel-functie/voetpad/
 
- 
+
 
 Lezen:
 * [ANBO "Stoep en straat toegankelijk in alle fasen"](https://mensenstraat.nl/wp-content/uploads/2014/03/anbo-straat2008stoep36geheel.pdf)
