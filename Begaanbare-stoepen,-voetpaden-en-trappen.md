@@ -31,6 +31,7 @@ Met vrijwilligers inventariseer je de situatie hierbij kan je gebruik maken van 
 
 # Bronnen
 
+Veel informatie over stoepen is te vinden in de openbare BGT data van de gemeente:
 * BGT - [Wegdeel](https://geonovum.github.io/IMGeo-objectenhandboek/wegdeel)
 * BGT - [Wegdeel voetpad](https://geonovum.github.io/IMGeo-objectenhandboek/wegdeel#voetpad)
 * BGT - [Wegdeel voetpad op trap](https://geonovum.github.io/IMGeo-objectenhandboek/wegdeel#voetpad-op-trap)
