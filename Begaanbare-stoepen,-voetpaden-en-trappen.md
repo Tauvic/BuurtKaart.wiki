@@ -17,7 +17,7 @@ Aandachtspunten:
 * Kwaliteitscriteria (normen CROW, normen gemeente)
 * Zelf doen: bladeren opvegen, strooien.
 
-Ter inspiratie: Een fraaie kaart met de toegankelijkheid helaas alleen in Seattle
+Ter inspiratie: [Access map](https://www.accessmap.io/) Een fraaie kaart met de toegankelijkheid helaas alleen in Seattle
 ![Toegankelijkheid](https://tauvicr.files.wordpress.com/2022/01/coolmaps_toegangkelijkheid.png)
 
 # Werkwijze
