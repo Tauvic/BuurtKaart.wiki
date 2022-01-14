@@ -2,7 +2,8 @@
 
 # Kaarten worden alleen gemaakt door stoere mannen in houten schepen of kan jij het ook?
 
-Namen als Vasco da Gama, Marco Polo, Christoffel Columbus en James Cook blijven in ons geheugen gegrift. Hieronder een lijstje van 10 beroemde ontdekkingsreizigers die grote delen van de wereld in kaart hebben gebracht.
+Namen als Vasco da Gama, Marco Polo, Christoffel Columbus en James Cook blijven in ons geheugen gegrift. Hieronder een lijstje van 10 beroemde ontdekkingsreizigers die grote delen van de wereld in kaart hebben gebracht. Met wat geluk kom jij hier tussen te staan.
+
 |Naam|Reis|
 |--|--|
 |Hanno uit Carthago (leefde rond 500 v.Chr.)| Verkende de noord- en noordwestkust van Afrika. Volgens sommige verhalen kwam hij tot Centraal Afrika, waar hij waarschijnlijk een van de eerste beschrijvingen van gorilla's optekende.|
