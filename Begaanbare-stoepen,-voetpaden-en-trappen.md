@@ -36,6 +36,9 @@ Je kan bijvoorbeeld kijken waar veel ouderen wonen en waar belangrijke routes li
    * zet de begaanbaarheid van stoepen op de buurtkaart (informeer bewoners, motivatie vrijwilligers)
    * meld het aan de gemeente (zodat deze waar nodig actie kan ondernemen)
 
+
+De [OpenSidewalks](https://www.opensidewalks.com/) organisatie heeft hiervoor een [handleiding mapping OpenSidewalks data in OpenStreetMap](https://github.com/OpenSidewalks/OpenSidewalks-Schema/blob/master/OpenSidewalks_Mapping_Guide_P1.pdf) ontwikkeld.
+
 |Omgeving|BGT data |
 |--|--|
 |<img src="https://tauvicr.files.wordpress.com/2022/01/img_20220113_104405135.jpg" width="300"><img src="https://tauvicr.files.wordpress.com/2022/01/img_20220113_104456128-1.jpg" width="300">|<img src="https://tauvicr.files.wordpress.com/2022/01/bgt_informatie.png" width="600">|
