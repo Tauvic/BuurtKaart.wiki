@@ -78,5 +78,6 @@ Lezen:
 * OpenStreetMap [The best world map for accessibility](https://blog.openstreetmap.org/2020/12/02/the-best-world-map-for-accessibility/)
 * [Handboek 
 Nijmegen Toegankelijk](Link)
-
+* [Wheelmaps](https://wheelmap.org/)
+* [Accessible maps](https://accessiblemaps.de/)
 * [Thesis "The Effect of Footway Crossfall Gradient on Wheelchair Accessibility"](https://www.researchgate.net/publication/267995686_The_Effect_of_Footway_Crossfall_Gradient_on_Wheelchair_Accessibility)
