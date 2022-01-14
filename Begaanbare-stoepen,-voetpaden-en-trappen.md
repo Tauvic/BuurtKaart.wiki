@@ -1,5 +1,5 @@
 # Waarom Inventarisatie begaanbaarheid stoepen, voetpaden en trappen
-<img src="https://tauvicr.files.wordpress.com/2022/01/img_7240web400.jpg" width="50%" align="right"/>
+<img src="https://www.opensidewalks.com/images/wheelchair_curb.jpg" width="50%" align="right"/>
 
 In een ideale omgeving kunnen alle voetgangers zowel jong en oud, met of zonder kinderwagen / rollator / [rolstoel](https://wiki.openstreetmap.org/wiki/Key:wheelchair) overal makkelijk komen.
 De stoepen zijn recht, schoon, er ligt geen afval, fietsen staan netjes geparkeerd in de beugels.
@@ -17,7 +17,11 @@ Aandachtspunten:
 * Kwaliteitscriteria (normen CROW, normen gemeente)
 * Zelf doen: bladeren opvegen, strooien.
 
+Ter inspiratie: Een fraaie kaart met de toegankelijkheid helaas alleen in Seattle
+![Toegankelijkheid](https://tauvicr.files.wordpress.com/2022/01/coolmaps_toegangkelijkheid.png)
+
 # Werkwijze
+<img src="https://user-images.githubusercontent.com/614929/96193072-a7f6dc00-0f47-11eb-8689-36e112d79a49.jpg" width="50%" align="right"/>
 
 Er zijn heel veel loopoppervlakten in de vorm van stoepen, voetpaden en trappen. Je zal een keuze moeten maken op basis van de behoefte en prioriteiten.
 Je kan bijvoorbeeld kijken waar veel ouderen wonen en waar belangrijke routes liggen naar veel gebruikte locaties. Met vrijwilligers inventariseer je de situatie hierbij kan je gebruik maken van hulpmiddelen (camera, meetlint, waterpas, registratietools)
@@ -71,6 +75,8 @@ https://www.amsterdam.nl/stelselpedia/bgt-index/handboek-inwinnen/bgt-objectenha
 
 Lezen:
 * [ANBO "Stoep en straat toegankelijk in alle fasen"](https://mensenstraat.nl/wp-content/uploads/2014/03/anbo-straat2008stoep36geheel.pdf)
+* OpenStreetMap [The best world map for accessibility](https://blog.openstreetmap.org/2020/12/02/the-best-world-map-for-accessibility/)
 * [Handboek 
 Nijmegen Toegankelijk](Link)
+
 * [Thesis "The Effect of Footway Crossfall Gradient on Wheelchair Accessibility"](https://www.researchgate.net/publication/267995686_The_Effect_of_Footway_Crossfall_Gradient_on_Wheelchair_Accessibility)
