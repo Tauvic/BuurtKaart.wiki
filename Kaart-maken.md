@@ -19,11 +19,13 @@ Welke tools en skills heb je nodig:
 
 Om een kaart te maken heb je informatie nodig. Die zal je eerst moeten verzamelen tijdens de ontdekkingsreis. 
 In het eenvoudigste geval heb je de informatie al beschikbaar. Maar het kan ook zijn dat je die eerste met veel moeite moet verzamelen en bewerken tot deze geschikt is om op de kaart te zetten.
-
+<img src="https://camo.githubusercontent.com/dede8bd87edaf17a1eebcc832ce59e5abcfa5000e8e305dde140d91b81211308/68747470733a2f2f746175766963722e66696c65732e776f726470726573732e636f6d2f323032322f30312f62757572746b616172745f756d61702e706e67" width="50%" align="right"/>
 * Snel een kaart maken: 
-  * [UMap](https://wiki.openstreetmap.org/wiki/UMap) lees de [handleiding](https://wiki.openstreetmap.org/wiki/UMap/Guide)
+  * [UMap](https://wiki.openstreetmap.org/wiki/UMap) voorbeeld hiernaast, lees de [handleiding](https://wiki.openstreetmap.org/wiki/UMap/Guide)
   * Thematische kaart met [MapComplete](https://mapcomplete.osm.be/benches.html?z=17&lat=52.29307&lon=5.60446&language=en&background=Actueel_orthoHR_WMTS) deze kan je gemakkelijk laten bijwerken vanuit OpenStreetMap
   * 3D View op je omgeving [3DBag](https://3dbag.nl/en/viewer?rdx=170319.18992032314&rdy=478649.60541707027&ox=48.11499452401722&oy=992.9849208398905&oz=753.617209656828) en [OSM Buildings](https://osmbuildings.org/?lat=52.29299&lon=5.60433&zoom=17.3&tilt=45&rotation=-12)
 * Data uit diverse bronnen bij elkaar brengen, analyseren en bewerken: 
   * gebruik een GIS systeem [QGIS](https://www.qgis.org/en/site/)
   * maak vanuit QGIS een image (plaatje) of exporteer je data naar één van bovenstaande kaart systemen
+
+<img src="https://tauvicr.files.wordpress.com/2022/01/coolmaps_visionzero.png"/>
