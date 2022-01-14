@@ -20,5 +20,10 @@ Welke tools en skills heb je nodig:
 Om een kaart te maken heb je informatie nodig. Die zal je eerst moeten verzamelen tijdens de ontdekkingsreis. 
 In het eenvoudigste geval heb je de informatie al beschikbaar. Maar het kan ook zijn dat je die eerste met veel moeite moet verzamelen en bewerken tot deze geschikt is om op de kaart te zetten.
 
-* Snel een kaart maken: gebruik https://wiki.openstreetmap.org/wiki/UMap lees de [handleiding](https://wiki.openstreetmap.org/wiki/UMap/Guide)
-* Data uit diverse bronnen bij elkaar brengen en bewerken: gebruik [QIGS](https://www.qgis.org/en/site/)
+* Snel een kaart maken: 
+  * [UMap](https://wiki.openstreetmap.org/wiki/UMap) lees de [handleiding](https://wiki.openstreetmap.org/wiki/UMap/Guide)
+  * Thematische kaart met [MapComplete](https://mapcomplete.osm.be/benches.html?z=17&lat=52.29307&lon=5.60446&language=en&background=Actueel_orthoHR_WMTS)
+  * 3D View op je omgeving [3DBag](https://3dbag.nl/en/viewer?rdx=170319.18992032314&rdy=478649.60541707027&ox=48.11499452401722&oy=992.9849208398905&oz=753.617209656828)
+* Data uit diverse bronnen bij elkaar brengen, analyseren en bewerken: 
+  * gebruik een GIS systeem [QGIS](https://www.qgis.org/en/site/)
+  * maak vanuit QGIS een image (plaatje) of exporteer je data naar één van bovenstaande kaart systemen
