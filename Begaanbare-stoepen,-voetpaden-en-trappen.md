@@ -77,6 +77,7 @@ https://www.amsterdam.nl/stelselpedia/bgt-index/handboek-inwinnen/bgt-objectenha
 
 
 Lezen:
+* [Advies toegankelijkheid](batutrecht.nl)
 * [Bouwadvies toegankelijkheid - VOETPADEN
  VOOR
  IEDEREEN](pdf)
