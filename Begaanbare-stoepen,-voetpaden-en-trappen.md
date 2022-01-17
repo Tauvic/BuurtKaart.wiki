@@ -30,9 +30,11 @@ Aandachtspunten:
 <img src="https://user-images.githubusercontent.com/614929/96193072-a7f6dc00-0f47-11eb-8689-36e112d79a49.jpg" width="50%" align="right"/>
 
 In de ideale situatie voert de gemeente zelf regelmatig inspecties uit en kan je de resultaten daarvan opvragen. Je hoeft dan alleen te kijken of de werkmethode goed is en de beoordelingscriteria voldoen. Als dit niet is gebeurd zal je kunnen overwegen 
-* enquete over de kwaliteit
-* zelf een inspectie uit te voeren
+* buurtenquete over de kwaliteit van voetpaden
 * wachten tot mensen hun klachten melden.
+* zelf een inspectie uitvoeren
+
+Een buurtenquete is het snelste methode je verzameld de ervaring van mensen en waar nodig controleer je of de situatie inderdaad verbetering behoeft. Het succes is wel afhankelijk van een goed bruikbare response. Zelf een inspectie uitvoeren kost het meeste tijd, maar levert het meest gedetailleerde beeld.
 
 # Zelf een inspectie uitvoeren
 
