@@ -25,6 +25,7 @@ Inhoud:
     * [Begaanbare stoepen, voetpaden en trappen](https://github.com/Tauvic/BuurtKaart/wiki/Begaanbare-stoepen,-voetpaden-en-trappen)
     * [Verlichting](https://github.com/Tauvic/BuurtKaart/wiki/Verlichting)    
     * [Gladheidbestrijden](https://github.com/Tauvic/BuurtKaart/wiki/Gladheid-bestrijden) (Zout strooien, bladeren)
+    * [Routeplanner](https://github.com/Tauvic/BuurtKaart/wiki/Routeplanner)
     * [Veilige routes](https://github.com/Tauvic/BuurtKaart/wiki/Veilige-routes)
 * [Techniek](https://github.com/Tauvic/BuurtKaart/wiki/Techniek)
 * [TO-DO en ideeën](https://github.com/Tauvic/BuurtKaart/wiki/TO-DO---Idee%C3%ABn-lijst)
