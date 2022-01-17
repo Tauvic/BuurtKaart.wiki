@@ -14,7 +14,7 @@ Inhoud:
     * Hondenuitlaatplekken
     * Straatmeubilair Bankjes, picknicktafels, afvalbakken
     * [Verlichting](https://github.com/Tauvic/BuurtKaart/wiki/Verlichting)
-    * Parkeerruimte
+    * Parkeerruimte (gehandicapten)
   * Recreatie & milieu
     * [Bomen](https://github.com/Tauvic/BuurtKaart/wiki/Bomen)
     * [Onkruid](https://github.com/Tauvic/BuurtKaart/wiki/Onkruid)
