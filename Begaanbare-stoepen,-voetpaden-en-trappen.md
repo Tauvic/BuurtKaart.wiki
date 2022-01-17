@@ -11,6 +11,7 @@ En oversteken van de straat is geen probleem, de [randen](https://wiki.openstree
 Belangrijkste criteria:
 * Is het oppervlakte begaanbaar (tegels recht en vlak, voegen juiste afstand, zonder breuken en gaten)
 * Is de het oppervlak vlak (afloop binnen bepaalde grenzen (zowel in de looprichting en dwars daarop)
+* Is er voldoende ruimte (breedte beschikbaar voor bewegen, soms ook de vrije hoogte)
 * Zijn er afgeschuinde randen (voor rollators) overal waar de voetganger moet oversteken
 * Vrij van obstakels (bomen, fietsen, palen), 
 * Vrij van onkruid en bladeren (gevaar voor uitglijden).
@@ -94,7 +95,7 @@ Lezen:
 * [Advies toegankelijkheid](batutrecht.nl)
 * [Bouwadvies toegankelijkheid - VOETPADEN
  VOOR
- IEDEREEN](pdf)
+ IEDEREEN](http://www.batutrecht.nl/download/Voetpaden%20voor%20iedereen.pdf)
 * [ANBO "Stoep en straat toegankelijk in alle fasen"](https://mensenstraat.nl/wp-content/uploads/2014/03/anbo-straat2008stoep36geheel.pdf)
 * OpenStreetMap [The best world map for accessibility](https://blog.openstreetmap.org/2020/12/02/the-best-world-map-for-accessibility/)
 * [Handboek 
