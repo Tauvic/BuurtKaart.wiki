@@ -77,6 +77,9 @@ https://www.amsterdam.nl/stelselpedia/bgt-index/handboek-inwinnen/bgt-objectenha
 
 
 Lezen:
+* [Bouwadvies toegankelijkheid - VOETPADEN
+ VOOR
+ IEDEREEN](pdf)
 * [ANBO "Stoep en straat toegankelijk in alle fasen"](https://mensenstraat.nl/wp-content/uploads/2014/03/anbo-straat2008stoep36geheel.pdf)
 * OpenStreetMap [The best world map for accessibility](https://blog.openstreetmap.org/2020/12/02/the-best-world-map-for-accessibility/)
 * [Handboek 
