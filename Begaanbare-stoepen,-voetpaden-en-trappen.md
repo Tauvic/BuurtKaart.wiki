@@ -8,14 +8,20 @@ Het oppervlak is makkelijk te belopen en rollator vriendelijk, is [sneeuw](https
 Waar nodig zijn er voorzieningen voor blinden met relieftegels en geleidelijnen.
 En oversteken van de straat is geen probleem, de [randen](https://wiki.openstreetmap.org/wiki/Key:kerb) zijn zo ingericht dat je er gemakkelijk open en af kan met je rollator. 
 
+Belangrijkste criteria:
+* Is het oppervlakte begaanbaar (tegels recht en vlak, voegen juiste afstand, zonder breuken en gaten)
+* Is de stoep recht (afloop binnen bepaalde grenzen (zowel in de looprichting en dwars daarop)
+* Zijn er afgeschuinde randen (voor rollators)
+
 Aandachtspunten:
-* Behoefte (ouderen, gehandicapten, slechtzienden, rollator, scootmobiel & rolstoel, iedereen)
+* Behoefte (begaanbaar voor ouderen, gehandicapten, slechtzienden, rollator, scootmobiel & rolstoel, iedereen)
 * Blinden [relieftegels en geleidelijnen](https://wiki.openstreetmap.org/wiki/Key:tactile_paving)
 * Voor [trappen](https://wiki.openstreetmap.org/wiki/Tag:highway%3Dsteps): handrails en fietsgoot
-* Obstakels (bomen, fietsen, palen), Losse tegels, Scheef aflopend, onkruid en bladeren maakt glad.
-* Bespeelbare stoepen (3meter breed zie [speelterreinen](https://github.com/Tauvic/BuurtKaart/wiki/Project-speelterreinen))
-* Kwaliteitscriteria (normen CROW, normen gemeente)
+* Vrij van obstakels (bomen, fietsen, palen), Losse tegels, Scheef aflopend, onkruid en bladeren maakt glad.
+* Bespeelbare stoepen voor kinderen (3meter breed zie [speelterreinen](https://github.com/Tauvic/BuurtKaart/wiki/Project-speelterreinen))
+* Kwaliteitscriteria (normen CROW, normen gemeente, specifieke wensen van de bewoners)
 * Zelf doen: bladeren opvegen, strooien.
+
 
 Ter inspiratie: [Access map](https://www.accessmap.io/) Een fraaie kaart met de toegankelijkheid helaas alleen in Seattle
 ![Toegankelijkheid](https://tauvicr.files.wordpress.com/2022/01/coolmaps_toegangkelijkheid.png)
