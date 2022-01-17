@@ -10,21 +10,20 @@ En oversteken van de straat is geen probleem, de [randen](https://wiki.openstree
 
 Belangrijkste criteria:
 * Is het oppervlakte begaanbaar (tegels recht en vlak, voegen juiste afstand, zonder breuken en gaten)
-* Is de stoep recht (afloop binnen bepaalde grenzen (zowel in de looprichting en dwars daarop)
+* Is de het oppervlak vlak (afloop binnen bepaalde grenzen (zowel in de looprichting en dwars daarop)
 * Zijn er afgeschuinde randen (voor rollators) overal waar de voetganger moet oversteken
+* Vrij van obstakels (bomen, fietsen, palen), 
+* Vrij van onkruid en bladeren (gevaar voor uitglijden).
+* Voor [trappen](https://wiki.openstreetmap.org/wiki/Tag:highway%3Dsteps)
+   * zijn er handrails voor grote en kleine mensen
+   * goten voor fietsen
+   * alternatieve paden of liften voor rolstoelen
+* Blinden [relieftegels en geleidelijnen](https://wiki.openstreetmap.org/wiki/Key:tactile_paving)
 
 Aandachtspunten:
-* Behoefte (begaanbaar voor ouderen, gehandicapten, slechtzienden, rollator, scootmobiel & rolstoel, iedereen)
-* Blinden [relieftegels en geleidelijnen](https://wiki.openstreetmap.org/wiki/Key:tactile_paving)
-* Voor [trappen](https://wiki.openstreetmap.org/wiki/Tag:highway%3Dsteps): handrails en fietsgoot
-* Vrij van obstakels (bomen, fietsen, palen), Losse tegels, Scheef aflopend, onkruid en bladeren maakt glad.
 * Bespeelbare stoepen voor kinderen (3meter breed zie [speelterreinen](https://github.com/Tauvic/BuurtKaart/wiki/Project-speelterreinen))
 * Kwaliteitscriteria (normen CROW, normen gemeente, specifieke wensen van de bewoners)
 * Zelf doen: bladeren opvegen, strooien.
-
-
-Ter inspiratie: [Access map](https://www.accessmap.io/) Een fraaie kaart met de toegankelijkheid helaas alleen in Seattle
-![Toegankelijkheid](https://tauvicr.files.wordpress.com/2022/01/coolmaps_toegangkelijkheid.png)
 
 # Werkwijze
 <img src="https://user-images.githubusercontent.com/614929/96193072-a7f6dc00-0f47-11eb-8689-36e112d79a49.jpg" width="50%" align="right"/>
