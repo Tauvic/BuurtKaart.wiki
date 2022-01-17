@@ -11,7 +11,7 @@ En oversteken van de straat is geen probleem, de [randen](https://wiki.openstree
 Belangrijkste criteria:
 * Is het oppervlakte begaanbaar (tegels recht en vlak, voegen juiste afstand, zonder breuken en gaten)
 * Is de stoep recht (afloop binnen bepaalde grenzen (zowel in de looprichting en dwars daarop)
-* Zijn er afgeschuinde randen (voor rollators)
+* Zijn er afgeschuinde randen (voor rollators) overal waar de voetganger moet oversteken
 
 Aandachtspunten:
 * Behoefte (begaanbaar voor ouderen, gehandicapten, slechtzienden, rollator, scootmobiel & rolstoel, iedereen)
