@@ -25,11 +25,20 @@ Aandachtspunten:
 * Kwaliteitscriteria (normen CROW, normen gemeente, specifieke wensen van de bewoners)
 * Zelf doen: bladeren opvegen, strooien.
 
-# Werkwijze
+# Werkwijze kiezen
 <img src="https://user-images.githubusercontent.com/614929/96193072-a7f6dc00-0f47-11eb-8689-36e112d79a49.jpg" width="50%" align="right"/>
 
+In de ideale situatie voert de gemeente zelf regelmatig inspecties uit en kan je de resultaten daarvan opvragen. Je hoeft dan alleen te kijken of de werkmethode goed is en de beoordelingscriteria voldoen. Als dit niet is gebeurd zal je kunnen overwegen 
+* enquete over de kwaliteit
+* zelf een inspectie uit te voeren
+* wachten tot mensen hun klachten melden.
+
+# Zelf een inspectie uitvoeren
+
 Er zijn heel veel loopoppervlakten in de vorm van stoepen, voetpaden en trappen. Je zal een keuze moeten maken op basis van de behoefte en prioriteiten.
-Je kan bijvoorbeeld kijken waar veel ouderen wonen en waar belangrijke routes liggen naar veel gebruikte locaties. Met vrijwilligers inventariseer je de situatie hierbij kan je gebruik maken van hulpmiddelen (camera, meetlint, waterpas, registratietools)
+Je kan bijvoorbeeld kijken waar veel ouderen wonen en waar belangrijke routes liggen naar veel gebruikte locaties. Met vrijwilligers inventariseer je de situatie hierbij kan je gebruik maken van hulpmiddelen (camera, meetlint, waterpas, registratietools).
+
+De resultaten van een inspectie kan je vastleggen op papier maar het is te overwegen dit te doen met OpenStreetMap. Dan is de data openbaar beschikbaar en kunnen ook router programma's voor voetgangers en rolstoelen er gebruik van maken.
 
 * Bepaal de aandachtspunten en normen (Zie ANBO of CROW normen)
 * Bepaal waar je gaat schouwen (waar de behoefte het grootst is)
