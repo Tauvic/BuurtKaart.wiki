@@ -33,7 +33,7 @@ Aandachtspunten:
 * Zelf doen: bladeren opvegen, strooien.
 
 # Werkwijze kiezen
-<img src="https://user-images.githubusercontent.com/614929/96193072-a7f6dc00-0f47-11eb-8689-36e112d79a49.jpg" width="50%" align="right"/>
+<img msrc="https://user-images.githubusercontent.com/614929/96193072-a7f6dc00-0f47-11eb-8689-36e112d79a49.jpg" width="50%" align="right"/>
 
 In de ideale situatie heeft de gemeente de infrastructuur goed ingericht en voert ze zelf regelmatig inspecties uit. Dan kan je de inspectie rapporten opvragen en hoef je alleen te kijken of de inspectiemethode goed is en de beoordelingscriteria voldoen aan jouw behoeften. Als dit niet zo is zal je zelf actie kunnen ondernemen: 
 * een buurt enquete houden over de bereikbaarheid (kwaliteit van voetpaden en trappen, veiligheid)
@@ -47,6 +47,8 @@ Een **buurtenquete** is het snelste methode je verzameld de ervaring van mensen 
 Er zijn heel veel loopoppervlakten in de vorm van stoepen, voetpaden en trappen. Je zal een keuze moeten maken op basis van de behoefte en prioriteiten.
 Je kan bijvoorbeeld kijken waar veel ouderen wonen en waar belangrijke routes liggen naar veel gebruikte locaties. Met vrijwilligers inventariseer je de situatie hierbij kan je gebruik maken van hulpmiddelen (camera, meetlint, waterpas, registratietools).
 
+<img src="https://tauvicr.files.wordpress.com/2022/01/coolmaps_ors.png" alt="Routeplanner voor rolstoel" width="50%" align="right"/>
+
 De resultaten van een inspectie kan je vastleggen op papier maar het is te overwegen dit te doen met OpenStreetMap. Dan is de data openbaar beschikbaar en kunnen ook [routeplanner](https://github.com/Tauvic/BuurtKaart/wiki/Routeplanner) programma's voor voetgangers en rolstoelen er gebruik van maken.
 
 * Bepaal de aandachtspunten en normen (Zie ANBO of CROW normen)
@@ -58,7 +60,6 @@ De resultaten van een inspectie kan je vastleggen op papier maar het is te overw
 * Terugkoppelen van de situatie
    * zet de begaanbaarheid van stoepen op de buurtkaart (informeer bewoners, motivatie vrijwilligers)
    * meld het aan de gemeente (zodat deze waar nodig actie kan ondernemen)
-
 
 De [OpenSidewalks](https://www.opensidewalks.com/) organisatie heeft hiervoor een [handleiding mapping OpenSidewalks data in OpenStreetMap](https://github.com/OpenSidewalks/OpenSidewalks-Schema/blob/master/OpenSidewalks_Mapping_Guide_P1.pdf) ontwikkeld.
 
