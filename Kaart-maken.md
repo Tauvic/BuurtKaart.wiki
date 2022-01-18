@@ -33,6 +33,8 @@ Goed nieuws vanaf nu zijn er superscherpe 7.5cm resolutie luchtfoto's gratis bes
 Kies in de [viewer](https://www.pdok.nl/viewer/) de zomer of winterversie:
 <img src="https://tauvicr.files.wordpress.com/2022/01/coolmaps_luchtfoto.png"/>
 
+![Kaart voor slechtzienden](https://tauvicr.files.wordpress.com/2022/01/og_image.jpg)
+
 De nabije toekomst, een real-time dashboard op de stad (bron ESRI):
 
 <img src="https://tauvicr.files.wordpress.com/2022/01/coolmaps_visionzero.png"/>
