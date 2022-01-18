@@ -40,7 +40,7 @@ In de ideale situatie heeft de gemeente de infrastructuur goed ingericht en voer
 * wachten tot mensen hun klachten melden.
 * zelf een inspectie uitvoeren
 
-Een buurtenquete is het snelste methode je verzameld de ervaring van mensen en waar nodig controleer je of de situatie inderdaad verbetering behoeft. Het succes is wel afhankelijk van een goede en bruikbare response. Zelf een inspectie uitvoeren kost het meeste tijd, maar levert ook het meest gedetailleerde beeld, daarnaast kan je de verzamelde data weer gebruiken als invoer voor routeplanners. Met goede data over de kwaliteit van voetpaden kunnen routeplanners de beste routes bepalen. Ook kan je routeplanners gebruiken om de bereikbaarheid van essentiële locaties te testen. 
+Een **buurtenquete** is het snelste methode je verzameld de ervaring van mensen en waar nodig controleer je of de situatie inderdaad verbetering behoeft. Het succes is wel afhankelijk van een goede en bruikbare response. Zelf een **inspectie** uitvoeren kost het meeste tijd, maar levert ook het meest gedetailleerde beeld, daarnaast kan je de verzamelde data weer gebruiken als invoer voor **routeplanners**. Met goede data over de kwaliteit van voetpaden kunnen routeplanners de beste routes bepalen. Ook kan je routeplanners gebruiken om de bereikbaarheid van essentiële locaties te testen. 
 
 # Zelf een inspectie uitvoeren
 
