@@ -29,6 +29,14 @@ In het eenvoudigste geval heb je de informatie al beschikbaar. Maar het kan ook 
   * gebruik een GIS systeem [QGIS](https://www.qgis.org/en/site/)
   * maak vanuit QGIS een image (plaatje) of exporteer je data naar één van bovenstaande kaart systemen
 
+
+# Gemeenten kunnen het ook (sommige)
+
+https://kaart.haarlem.nl/app/maps
+
+
+# Nog meer spul
+
 Goed nieuws vanaf nu zijn er superscherpe 7.5cm resolutie luchtfoto's gratis beschikbaar voor iedereen.
 Kies in de [viewer](https://www.pdok.nl/viewer/) de zomer of winterversie:
 <img src="https://tauvicr.files.wordpress.com/2022/01/coolmaps_luchtfoto.png"/>
