@@ -100,15 +100,16 @@ https://www.amsterdam.nl/stelselpedia/bgt-index/handboek-inwinnen/bgt-objectenha
 
 
 Lezen:
-* [Advies toegankelijkheid](batutrecht.nl)
-* [Bouwadvies toegankelijkheid - VOETPADEN
- VOOR
- IEDEREEN](http://www.batutrecht.nl/download/Voetpaden%20voor%20iedereen.pdf)
-* [ANBO "Stoep en straat toegankelijk in alle fasen"](https://mensenstraat.nl/wp-content/uploads/2014/03/anbo-straat2008stoep36geheel.pdf)
-* OpenStreetMap [The best world map for accessibility](https://blog.openstreetmap.org/2020/12/02/the-best-world-map-for-accessibility/)
-* [Handboek 
-Nijmegen Toegankelijk](Link)
-* OpenStraatMap discussie: [Het intekenen van het trottoir als highway.](https://forum.openstreetmap.org/viewtopic.php?id=60195)
-* [Wheelmaps](https://wheelmap.org/)
-* [Accessible maps](https://accessiblemaps.de/)
-* [Thesis "The Effect of Footway Crossfall Gradient on Wheelchair Accessibility"](https://www.researchgate.net/publication/267995686_The_Effect_of_Footway_Crossfall_Gradient_on_Wheelchair_Accessibility)
+* Normen
+  * [Advies toegankelijkheid](batutrecht.nl)
+  * [Bouwadvies toegankelijkheid - VOETPADEN VOOR IEDEREEN](http://www.batutrecht.nl/download/Voetpaden%20voor%20iedereen.pdf)
+  * [ANBO "Stoep en straat toegankelijk in alle fasen"](https://mensenstraat.nl/wp-content/uploads/2014/03/anbo-straat2008stoep36geheel.pdf)
+  * [Handboek Nijmegen Toegankelijk](Link)
+* Tools
+  * OpenStreetMap [The best world map for accessibility](https://blog.openstreetmap.org/2020/12/02/the-best-world-map-for-accessibility/)
+  * OpenStraatMap discussie: [Het intekenen van het trottoir als highway.](https://forum.openstreetmap.org/viewtopic.php?id=60195)
+  * [Wheelmaps](https://wheelmap.org/)
+  * [Accessible maps](https://accessiblemaps.de/)
+* Wetenschap
+  * [Thesis "The Effect of Footway Crossfall Gradient on Wheelchair Accessibility"](https://www.researchgate.net/publication/267995686_The_Effect_of_Footway_Crossfall_Gradient_on_Wheelchair_Accessibility)
+  * [ArxIV: A Generalized Framework for Measuring Pedestrian Accessibility around the World Using Open Data](https://arxiv.org/pdf/2105.08814.pdf)
