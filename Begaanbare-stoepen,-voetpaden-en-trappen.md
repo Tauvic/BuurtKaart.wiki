@@ -1,8 +1,14 @@
 # Waarom Inventarisatie begaanbaarheid stoepen, voetpaden en trappen
 <img src="https://www.opensidewalks.com/images/wheelchair_curb.jpg" width="50%" align="right"/>
 
-In een ideale omgeving kunnen alle voetgangers zowel jong en oud, met of zonder kinderwagen / rollator / [rolstoel](https://wiki.openstreetmap.org/wiki/Key:wheelchair) overal makkelijk komen.
-De stoepen zijn recht, schoon, er ligt geen afval, fietsen staan netjes geparkeerd in de beugels.
+In een ideale omgeving zijn er voldoende goede voetpaden en kunnen alle voetgangers zowel jong en oud, met of zonder rollator / [rolstoel](https://wiki.openstreetmap.org/wiki/Key:wheelchair) / of visuele beperking  overal makkelijk en veilig komen. In de praktijk is dit niet zo. Wat kunnen we hier aan doen en hoe gaat dat de mensen helpen:
+
+* Inventariseren van de situatie
+* De situatie op de kaart zetten zodat iedereen op de hoogte is
+* De situatie verbeteren waar mogelijk
+* De meest geschikte route gebruiken: Routeplanner (profiel: fietser, wanderlaar, rolstoel, veiligheid)
+
+De ideale omgeving: De stoepen zijn recht, schoon, er ligt geen afval, fietsen staan netjes geparkeerd in de beugels.
 Bomen staan niet in de weg en houden hun wortels netjes bij zich.
 Het oppervlak is makkelijk te belopen en rollator vriendelijk, is [sneeuw](https://github.com/Tauvic/BuurtKaart/wiki/Gladheid-bestrijden) en [onkruidvrij](https://github.com/Tauvic/BuurtKaart/wiki/Onkruid), de tegels liggen netjes.
 Waar nodig zijn er voorzieningen voor blinden met relieftegels en geleidelijnen.
@@ -10,7 +16,7 @@ En oversteken van de straat is geen probleem, de [randen](https://wiki.openstree
 
 Belangrijkste criteria:
 * Is het oppervlakte begaanbaar (tegels recht en vlak, voegen juiste afstand, zonder breuken en gaten)
-* Is de het oppervlak vlak (afloop binnen bepaalde grenzen (zowel in de looprichting en dwars daarop)
+* Is de het oppervlak waterpas (afloop binnen bepaalde grenzen (zowel in de looprichting en dwars daarop)
 * Is er voldoende vrije doorloopruimte (breedte beschikbaar voor vrij bewegen, soms ook de vrije hoogte)
 * Zijn er afgeschuinde randen (voor rollators) overal waar de voetganger moet oversteken
 * Vrij van obstakels (bomen, fietsen, palen), 
