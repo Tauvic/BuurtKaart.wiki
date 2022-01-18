@@ -34,6 +34,10 @@ In het eenvoudigste geval heb je de informatie al beschikbaar. Maar het kan ook 
 
 https://kaart.haarlem.nl/app/maps
 
+Website: https://mapgallery.info
+Source code repository: https://github.com/mapgallery
+© 2017-2022 Baasgeo
+
 
 # Nog meer spul
 
