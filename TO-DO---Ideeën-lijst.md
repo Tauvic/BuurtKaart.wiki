@@ -7,6 +7,7 @@ Functioneel
 * BAG (niet Bach dus)
 
 Techniek
+* Lijst mapping tools: https://www.landscapepartnership.org/maps-data/gis-planning/gis-tools-resources/extensions-other-tools/open-source-web-mapping-tools
 * Zoek een echt super coole map applicatie liefst met 3D en VR rondkijk mogelijkheden
 * Optimalisatie speelterreinen: Doe meer met minder
 * PedCatch.com: pedestrian catchment walkability
