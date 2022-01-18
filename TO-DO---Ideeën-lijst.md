@@ -19,6 +19,9 @@ Techniek
 * Geluidoverlast QGIS: opeNoise plugin
 * Emissie: QGIS Road Emission Calculator
 * Tijdreis: hoe ontwikkeld de omgeving door de tijd
+* https://mapwith.ai/#13/36.70335/67.07788/0/55
+* A/B street traffic simulatie (SUMO)
+* BLIQ.report ongevallenscore
 
 
 
