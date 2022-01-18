@@ -3,10 +3,10 @@
 
 Begaanbare paden zijn belangrijk. Bewegen en buiten lopen is goed voor de gezondheid en bevorderd het leggen van sociale contacten. In een ideale omgeving zijn er voldoende goede voetpaden en kunnen alle voetgangers zowel jong en oud, met of zonder rollator / [rolstoel](https://wiki.openstreetmap.org/wiki/Key:wheelchair) / of visuele beperking  overal makkelijk en veilig komen. In de praktijk is dit niet overal zo. Wat kunnen we hier aan doen en hoe gaat dat de mensen helpen:
 
-* Inventariseren van de situatie
-* De situatie op de kaart zetten zodat iedereen op de hoogte is
-* De situatie verbeteren waar mogelijk
-* De meest geschikte route gebruiken: Routeplanner (profiel: fietser, wanderlaar, rolstoel, veiligheid)
+* Inventariseren van de situatie (**vaststellen**)
+* De situatie op de kaart zetten zodat iedereen op de hoogte is (**delen**)
+* De situatie verbeteren waar mogelijk (**actie ondernemen**)
+* De meest geschikte route gebruiken: Routeplanner (profiel: fietser, wandelaar, rolstoel, veiligheid)
 
 De ideale omgeving: De stoepen zijn recht, schoon, er ligt geen afval, fietsen staan netjes geparkeerd in de beugels.
 Bomen staan niet in de weg en houden hun wortels netjes bij zich.
