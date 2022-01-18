@@ -12,7 +12,7 @@ De ideale omgeving: De stoepen zijn recht, schoon, er ligt geen afval, fietsen s
 Bomen staan niet in de weg en houden hun wortels netjes bij zich.
 Het oppervlak is makkelijk te belopen en rollator vriendelijk, is [sneeuw](https://github.com/Tauvic/BuurtKaart/wiki/Gladheid-bestrijden) en [onkruidvrij](https://github.com/Tauvic/BuurtKaart/wiki/Onkruid), de tegels liggen netjes.
 Waar nodig zijn er voorzieningen voor blinden met relieftegels en geleidelijnen.
-En oversteken van de straat is geen probleem, de [randen](https://wiki.openstreetmap.org/wiki/Key:kerb) zijn zo ingericht dat je er gemakkelijk open en af kan met je rollator. 
+En oversteken van de straat is geen probleem, de [randen](https://wiki.openstreetmap.org/wiki/Key:kerb) zijn zo ingericht dat je er gemakkelijk open en af kan met je rollator. Waar nodig zijn er speciaal ingerichte voetganger oversteekplaatsen.
 
 Belangrijkste criteria:
 * Is het oppervlakte begaanbaar (tegels recht en vlak, voegen juiste afstand, zonder breuken en gaten)
