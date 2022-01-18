@@ -12,7 +12,7 @@ De ideale omgeving: De stoepen zijn recht, schoon, er ligt geen afval, fietsen s
 Bomen staan niet in de weg en houden hun wortels netjes bij zich.
 Het oppervlak is makkelijk te belopen en rollator vriendelijk, is [sneeuw](https://github.com/Tauvic/BuurtKaart/wiki/Gladheid-bestrijden) en [onkruidvrij](https://github.com/Tauvic/BuurtKaart/wiki/Onkruid), de tegels liggen netjes.
 Waar nodig zijn er voorzieningen voor blinden met relieftegels en geleidelijnen.
-En oversteken van de straat is geen probleem, de [randen](https://wiki.openstreetmap.org/wiki/Key:kerb) zijn zo ingericht dat je er gemakkelijk open en af kan met je rollator. Waar nodig zijn er speciaal ingerichte voetganger oversteekplaatsen.
+En oversteken van de straat is geen probleem, de [randen](https://wiki.openstreetmap.org/wiki/Key:kerb) zijn zo ingericht dat je er gemakkelijk open en af kan met je rollator. Waar nodig zijn er speciaal ingerichte voetganger oversteekplaatsen ([verkeersveiligheid](https://github.com/Tauvic/BuurtKaart/wiki/Verkeersveiligheid)).
 
 Belangrijkste criteria:
 * Is het oppervlakte begaanbaar (tegels recht en vlak, voegen juiste afstand, zonder breuken en gaten)
@@ -35,12 +35,12 @@ Aandachtspunten:
 # Werkwijze kiezen
 <img src="https://user-images.githubusercontent.com/614929/96193072-a7f6dc00-0f47-11eb-8689-36e112d79a49.jpg" width="50%" align="right"/>
 
-In de ideale situatie voert de gemeente zelf regelmatig inspecties uit en kan je de resultaten daarvan opvragen. Je hoeft dan alleen te kijken of de werkmethode goed is en de beoordelingscriteria voldoen. Als dit niet is gebeurd zal je kunnen overwegen 
-* buurtenquete over de kwaliteit van voetpaden
+In de ideale situatie heeft de gemeente de infrastructuur goed ingericht en voert ze zelf regelmatig inspecties uit. Dan kan je de inspectie rapporten opvragen en hoef je alleen te kijken of de inspectiemethode goed is en de beoordelingscriteria voldoen aan jouw behoeften. Als dit niet zo is zal je zelf actie kunnen ondernemen: 
+* een buurt enquete houden over de bereikbaarheid (kwaliteit van voetpaden en trappen, veiligheid)
 * wachten tot mensen hun klachten melden.
 * zelf een inspectie uitvoeren
 
-Een buurtenquete is het snelste methode je verzameld de ervaring van mensen en waar nodig controleer je of de situatie inderdaad verbetering behoeft. Het succes is wel afhankelijk van een goed bruikbare response. Zelf een inspectie uitvoeren kost het meeste tijd, maar levert het meest gedetailleerde beeld.
+Een buurtenquete is het snelste methode je verzameld de ervaring van mensen en waar nodig controleer je of de situatie inderdaad verbetering behoeft. Het succes is wel afhankelijk van een goede en bruikbare response. Zelf een inspectie uitvoeren kost het meeste tijd, maar levert ook het meest gedetailleerde beeld, daarnaast kan je de verzamelde data weer gebruiken als invoer voor routeplanners. Met goede data over de kwaliteit van voetpaden kunnen routeplanners de beste routes bepalen. Ook kan je routeplanners gebruiken om de bereikbaarheid van essentiële locaties te testen. 
 
 # Zelf een inspectie uitvoeren
 
