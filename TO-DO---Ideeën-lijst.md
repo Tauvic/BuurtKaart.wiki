@@ -22,6 +22,8 @@ Techniek
 * https://mapwith.ai/#13/36.70335/67.07788/0/55
 * A/B street traffic simulatie (SUMO)
 * BLIQ.report ongevallenscore
+* https://gemeente.groningen.nl/leidraad-leefkwaliteit-openbare-ruimte
+* https://kaart.haarlem.nl/app/maps
 
 
 
