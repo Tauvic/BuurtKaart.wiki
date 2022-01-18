@@ -1,7 +1,7 @@
-# Waarom Inventarisatie begaanbaarheid stoepen, voetpaden en trappen
+# Waarom?
 <img src="https://www.opensidewalks.com/images/wheelchair_curb.jpg" width="50%" align="right"/>
 
-In een ideale omgeving zijn er voldoende goede voetpaden en kunnen alle voetgangers zowel jong en oud, met of zonder rollator / [rolstoel](https://wiki.openstreetmap.org/wiki/Key:wheelchair) / of visuele beperking  overal makkelijk en veilig komen. In de praktijk is dit niet zo. Wat kunnen we hier aan doen en hoe gaat dat de mensen helpen:
+Begaanbare paden zijn belangrijk. Bewegen en buiten lopen is goed voor de gezondheid en bevorderd het leggen van sociale contacten. In een ideale omgeving zijn er voldoende goede voetpaden en kunnen alle voetgangers zowel jong en oud, met of zonder rollator / [rolstoel](https://wiki.openstreetmap.org/wiki/Key:wheelchair) / of visuele beperking  overal makkelijk en veilig komen. In de praktijk is dit niet overal zo. Wat kunnen we hier aan doen en hoe gaat dat de mensen helpen:
 
 * Inventariseren van de situatie
 * De situatie op de kaart zetten zodat iedereen op de hoogte is
