@@ -61,7 +61,7 @@ Je kan bijvoorbeeld kijken waar veel ouderen wonen en waar belangrijke routes li
 <img src="https://tauvicr.files.wordpress.com/2022/01/coolmaps_ors.png" alt="Routeplanner voor rolstoel" width="50%" align="right"/>
 
 De resultaten van een inspectie kan je vastleggen op papier maar het is te overwegen dit te doen met OpenStreetMap. Dan is de data openbaar beschikbaar en kunnen ook [routeplanner](https://github.com/Tauvic/BuurtKaart/wiki/Routeplanner) programma's voor voetgangers en rolstoelen er gebruik van maken.
-Bewoners kunnen een routeplanner gebuiken om de beste (snelste, veiligste, meet begaanbare) route te bepalen. De buurt vereniging kan een routeplanner gebruiken om de bereikbaarheid van essentiële locaties te testen vanuit diverse punten in de wijk.
+Bewoners kunnen een routeplanner gebuiken om de beste (snelste, veiligste, meest begaanbare) route te bepalen. De buurt vereniging kan een routeplanner gebruiken om de bereikbaarheid van essentiële locaties te testen vanuit diverse punten in de wijk.
 
 * Bepaal de aandachtspunten en normen (Zie ANBO of CROW normen)
 * Bepaal waar je gaat schouwen (waar de behoefte het grootst is)
