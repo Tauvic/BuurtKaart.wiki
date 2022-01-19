@@ -8,6 +8,8 @@ Begaanbare paden zijn belangrijk. Bewegen en buiten lopen is goed voor de gezond
 * De situatie verbeteren waar mogelijk (**actie ondernemen**)
 * De meest geschikte route gebruiken: Routeplanner (profiel: fietser, wandelaar, rolstoel, veiligheid)
 
+> **Belangrijk**: Het onderhouden van de wegen en paden in de openbare ruimte is een taak van de gemeente. Moeten we dit zelf doen? Is het controleren of deze taken wel goed uitgevoerd worden niet de verantwoordelijkheid van de gemeenteraad. Krijgt de raad de juiste informatie over de inrichting van de openbare ruimte, de kwaliteit van de voorzieningen en de uitwerking daarvan op de bewoners? Of moeten we ze daarbij helpen, wijzen op gebreken en zelfs verantwoordelijk stellen als het niet goed geregeld is?
+
 De ideale omgeving: De stoepen zijn recht, schoon, er ligt geen afval, fietsen staan netjes geparkeerd in de beugels.
 Bomen staan niet in de weg en houden hun wortels netjes bij zich.
 Het oppervlak is makkelijk te belopen en rollator vriendelijk, is [sneeuw](https://github.com/Tauvic/BuurtKaart/wiki/Gladheid-bestrijden) en [onkruidvrij](https://github.com/Tauvic/BuurtKaart/wiki/Onkruid), de tegels liggen netjes.
