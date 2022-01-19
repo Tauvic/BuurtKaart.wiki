@@ -1,7 +1,9 @@
 # Waarom?
 <img src="https://www.opensidewalks.com/images/wheelchair_curb.jpg" width="50%" align="right"/>
 
-Begaanbare paden zijn belangrijk. Bewegen en buiten lopen is goed voor de gezondheid en bevorderd het leggen van sociale contacten. In een ideale omgeving zijn er voldoende goede voetpaden en kunnen alle voetgangers zowel jong en oud, met of zonder rollator / [rolstoel](https://wiki.openstreetmap.org/wiki/Key:wheelchair) / of visuele beperking  overal makkelijk en veilig komen. In de praktijk is dit niet overal zo. Wat kunnen we hier aan doen en hoe gaat dat de mensen helpen:
+Begaanbare paden zijn belangrijk. Bewegen en buiten lopen is goed voor de gezondheid en bevorderd het leggen en onderhouden van sociale contacten. In een ideale omgeving zijn er voldoende goede voetpaden en kunnen alle voetgangers zowel jong en oud, met of zonder rollator / [rolstoel](https://wiki.openstreetmap.org/wiki/Key:wheelchair) / of visuele beperking  overal makkelijk en veilig komen. In de praktijk is dit niet overal zo.
+
+Wat kunnen we hier aan doen en hoe gaat dat de mensen helpen:
 
 * Inventariseren van de situatie (**vaststellen**)
 * De situatie op de kaart zetten zodat iedereen op de hoogte is (**delen**)
@@ -15,6 +17,13 @@ Bomen staan niet in de weg en houden hun wortels netjes bij zich.
 Het oppervlak is makkelijk te belopen en rollator vriendelijk, is [sneeuw](https://github.com/Tauvic/BuurtKaart/wiki/Gladheid-bestrijden) en [onkruidvrij](https://github.com/Tauvic/BuurtKaart/wiki/Onkruid), de tegels liggen netjes.
 Waar nodig zijn er voorzieningen voor blinden met relieftegels en geleidelijnen.
 En oversteken van de straat is geen probleem, de [randen](https://wiki.openstreetmap.org/wiki/Key:kerb) zijn zo ingericht dat je er gemakkelijk open en af kan met je rollator. Waar nodig zijn er speciaal ingerichte voetganger oversteekplaatsen ([verkeersveiligheid](https://github.com/Tauvic/BuurtKaart/wiki/Verkeersveiligheid)).
+
+| Situatie | Wat er aan te doen|
+|--|--|
+| Het initiële ontwerp en de inrichting was niet goed | Maak gebruik van goede richtlijnen. Controleer of de huidige inrichting voldoet |
+| De behoefte is in de loop van de tijd veranderd (meer ouderen, andere looproutes)| Houd goed contact met de buurtbewoners via de wijkvereniging|
+| De normen en criteria zijn veranderd| Blijf op de hoogte van ontwikkelingen |
+| Er is slijtage en achterstallig onderhoud| Regelmatige inspectie en onderhoud |
 
 Belangrijkste criteria:
 * Is het oppervlakte begaanbaar (tegels recht en vlak, voegen juiste afstand, zonder breuken en gaten)
