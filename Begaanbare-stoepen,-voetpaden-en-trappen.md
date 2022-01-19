@@ -38,6 +38,14 @@ Belangrijkste criteria:
    * alternatieve paden of liften voor rolstoelen
 * Blinden [relieftegels en geleidelijnen](https://wiki.openstreetmap.org/wiki/Key:tactile_paving)
 
+Herstel strategie overwegingen:
+* Kleine reparatie (snel en goedkoop, losliggende tegels)
+* Structurele aanpak van grotere problemen (hogere kosten, vrije breedte, dwarsprofiel, verlaagde stoeprand)
+* Welke aanpak is haalbaar binnen het budget
+* Welke aanpak heeft het gewenste effect op de beloopbaarheid
+* Hoeveel bewoners helpen we hiermee
+* Kunnen we een formule opstellen voor het bereikte effect = (voetgangers * v_beloopbaarheidfactor + rolstoelen * r_beloopbaarheidfactor)
+
 Aandachtspunten:
 * Bespeelbare stoepen voor kinderen (3meter breed zie [speelterreinen](https://github.com/Tauvic/BuurtKaart/wiki/Project-speelterreinen))
 * Kwaliteitscriteria (normen CROW, normen gemeente, specifieke wensen van de bewoners)
