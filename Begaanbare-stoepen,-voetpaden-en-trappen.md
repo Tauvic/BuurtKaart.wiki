@@ -21,7 +21,7 @@ En oversteken van de straat is geen probleem, de [randen](https://wiki.openstree
 | Situatie | Wat er aan te doen|
 |--|--|
 | Het initiële ontwerp en de inrichting was niet goed | Maak gebruik van goede richtlijnen. Controleer of de huidige inrichting voldoet. Bij nieuwbouw extra opletten. |
-| De behoefte is in de loop van de tijd veranderd (meer ouderen, andere looproutes)| Houd goed contact met de buurtbewoners via de wijkvereniging|
+| De behoefte is in de loop van de tijd veranderd (nieuwe buurtbewoners, meer ouderen, andere looproutes)| Houd goed contact met de buurtbewoners via de wijkvereniging|
 | De normen en criteria zijn veranderd| Blijf op de hoogte van ontwikkelingen |
 | Er is slijtage en achterstallig onderhoud| Regelmatige inspectie en onderhoud |
 
