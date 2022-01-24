@@ -47,6 +47,7 @@ Herstel strategie overwegingen:
 * Kunnen we een formule opstellen voor het bereikte effect = (voetgangers * v_beloopbaarheidfactor + rolstoelen * r_beloopbaarheidfactor)
 
 Aandachtspunten:
+* Wat kost het herstel van een situatie, een inschatting van de totale kosten en het beschikbare onderhoud budget is van belang.
 * Bespeelbare stoepen voor kinderen (3meter breed zie [speelterreinen](https://github.com/Tauvic/BuurtKaart/wiki/Project-speelterreinen))
 * Kwaliteitscriteria (normen CROW, normen gemeente, specifieke wensen van de bewoners)
 * Zelf doen: bladeren opvegen, strooien.
