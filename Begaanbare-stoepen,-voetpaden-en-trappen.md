@@ -122,6 +122,9 @@ https://www.amsterdam.nl/stelselpedia/bgt-index/handboek-inwinnen/bgt-objectenha
 
 
 Lezen:
+* Inspiratie:
+  * Campagne tegen obstakels op voetpaden: ["De stoep wordt gebruikt voor van alles en nog wat"](https://www.omropfryslan.nl/nieuws/1039363-campagne-tegen-obstakels-op-voetpaden-de-stoep-wordt-gebruikt-voor-van-alles-en-nog)
+  * Wandelnet [campagne](https://www.wandelnet.nl/nieuwsbericht/2021/03/05/Lancering-Voetlicht-campagne-Hou-dit-voetpad-vrij-dan-zijn-wij-ook-blij) 
 * Normen
   * [Advies toegankelijkheid](batutrecht.nl)
   * [Bouwadvies toegankelijkheid - VOETPADEN VOOR IEDEREEN](http://www.batutrecht.nl/download/Voetpaden%20voor%20iedereen.pdf)
