@@ -25,6 +25,12 @@ En oversteken van de straat is geen probleem, de [randen](https://wiki.openstree
 | De normen en criteria zijn veranderd| Blijf op de hoogte van ontwikkelingen |
 | Er is slijtage en achterstallig onderhoud| Regelmatige inspectie en onderhoud |
 
+Aspecten (met een zekere prioriteit van hoog naar laag):
+* Veiligheid (verkeer, vallen)
+* Bereikbaarheid (toegangkelijkheid voor iedereen)
+* Comfort (kwaliteit loopoppervlak, geluid)
+* Beleving (word je gestimuleerd om te wandelen en te fietsen)
+
 Belangrijkste criteria:
 * Is het oppervlakte begaanbaar (tegels recht en vlak, voegen juiste afstand, zonder breuken en gaten)
 * Is de het oppervlak waterpas (afloop binnen bepaalde grenzen (zowel in de looprichting en dwars daarop)
@@ -50,7 +56,7 @@ Aandachtspunten:
 * Wat kost het herstel van een situatie, een inschatting van de totale kosten en het beschikbare onderhoud budget is van belang.
 * Bespeelbare stoepen voor kinderen (3meter breed zie [speelterreinen](https://github.com/Tauvic/BuurtKaart/wiki/Project-speelterreinen))
 * Kwaliteitscriteria (normen CROW, normen gemeente, specifieke wensen van de bewoners)
-* Zelf doen: bladeren opvegen, strooien.
+* Zelf doen: bladeren opvegen, strooien en wellicht kleine reparaties.
 
 # Werkwijze kiezen
 <img msrc="https://user-images.githubusercontent.com/614929/96193072-a7f6dc00-0f47-11eb-8689-36e112d79a49.jpg" width="50%" align="right"/>
