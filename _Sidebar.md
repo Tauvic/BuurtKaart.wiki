@@ -7,7 +7,7 @@ Inhoud:
 * Thema's en projecten:
   * Organisatie & diensten
     * [Buurtjes](https://github.com/Tauvic/BuurtKaart/wiki/Buurtjes)
-    * [Meldingen](https://github.com/Tauvic/BuurtKaart/wiki/Meldingen) (klachten, ideeën, inspecties)
+    * [Meldingen](https://github.com/Tauvic/BuurtKaart/wiki/Meldingen,-enqu%C3%AAtes-en-inspecties) (klachten, enquêtes, ideeën, inspecties)
     * [Zwerfvuil opruimen](https://github.com/Tauvic/BuurtKaart/wiki/Zwerfvuil)
   * Voorzieningen
     * [Speelterreinen](https://github.com/Tauvic/BuurtKaart/wiki/Project-speelterreinen)
