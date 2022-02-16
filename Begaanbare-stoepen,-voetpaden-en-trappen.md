@@ -7,10 +7,12 @@ Wat kunnen we hier aan doen en hoe gaat dat de mensen helpen:
 
 * Inventariseren van de situatie (**vaststellen**)
 * De situatie op de kaart zetten zodat iedereen op de hoogte is (**delen**)
-* De situatie verbeteren waar mogelijk (**actie ondernemen**)
-* De meest geschikte route gebruiken: Routeplanner (profiel: fietser, wandelaar, rolstoel, veiligheid)
+* De meest geschikte en veilige route gebruiken: Routeplanner (profiel: fietser, wandelaar, rolstoel, veiligheid)
+* De situatie verbeteren waar mogelijk (**actie ondernemen**). Bijvoorbeeld melden bij de gemeente van gebreken of zelf verhelpen. De voetpaden op een hoger plan brengen door leuke ommetjes en mooie wandelroutes te ontwikkelen. 
 
-> **Belangrijk**: Het onderhouden van de wegen en paden in de openbare ruimte is een taak van de gemeente. Moeten we dit zelf doen? Is het controleren of deze taken wel goed uitgevoerd worden niet de verantwoordelijkheid van de gemeenteraad. Krijgt de raad de juiste informatie over de inrichting van de openbare ruimte, de kwaliteit van de voorzieningen en de uitwerking daarvan op de bewoners? Of moeten we ze daarbij helpen, wijzen op gebreken en zelfs verantwoordelijk stellen als het niet goed geregeld is?
+De activiteiten staan op volgorde van uitvoerbaarheid. Eerst inventariseren, dan je gedrag zo goed als mogelijk aanpassen aan de situatie (kan snel). Daarna kijken waar verbeteringen mogelijk en nodig zijn (dit kost meer tijd).
+
+> **Overdenking**: Het onderhouden van de wegen en paden in de openbare ruimte is een taak van de gemeente. Moeten we dit zelf doen? Is het controleren of deze taken wel goed uitgevoerd worden niet de verantwoordelijkheid van de gemeenteraad. Krijgt de raad de juiste informatie over de inrichting van de openbare ruimte, de kwaliteit van de voorzieningen en de uitwerking daarvan op de bewoners? Of moeten we ze daarbij helpen, wijzen op gebreken en zelfs verantwoordelijk stellen als het niet goed geregeld is? **TIP**: Zoek uit hoe het bij jouw gemeente is geregeld.
 
 De ideale omgeving: De stoepen zijn recht, schoon, er ligt geen afval, fietsen staan netjes geparkeerd in de beugels.
 Bomen staan niet in de weg en houden hun wortels netjes bij zich.
