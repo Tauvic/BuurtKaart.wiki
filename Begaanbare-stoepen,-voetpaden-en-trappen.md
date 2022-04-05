@@ -29,6 +29,8 @@ De leidende autoriteit op het gebied van voetpaden is de organisatie [Bouw Advie
 | De normen en criteria zijn veranderd| Blijf op de hoogte van ontwikkelingen |
 | Er is slijtage en achterstallig onderhoud| Regelmatige inspectie en onderhoud |
 
+<img src="https://tauvicr.files.wordpress.com/2022/04/geleidelijnen.png?w=694" width="50%" align="right"/>
+
 Aspecten (met een zekere prioriteit van hoog naar laag):
 * Veiligheid (verkeer, vallen)
 * Bereikbaarheid (toegangkelijkheid voor iedereen)
@@ -136,9 +138,10 @@ Lezen:
   * Voetlicht campagne (https://www.wandelnet.nl/-kees-mourits%2C-initiatiefnemer-voetlicht)
   * Campagne tegen obstakels op voetpaden: ["De stoep wordt gebruikt voor van alles en nog wat"](https://www.omropfryslan.nl/nieuws/1039363-campagne-tegen-obstakels-op-voetpaden-de-stoep-wordt-gebruikt-voor-van-alles-en-nog)
   * Wandelnet [campagne](https://www.wandelnet.nl/nieuwsbericht/2021/03/05/Lancering-Voetlicht-campagne-Hou-dit-voetpad-vrij-dan-zijn-wij-ook-blij) 
-* Normen
-  * [Advies toegankelijkheid](batutrecht.nl)
+* Normen & richtlijnen
+  * BAT Utrecht [Advies toegankelijkheid](batutrecht.nl)
   * [Bouwadvies toegankelijkheid - VOETPADEN VOOR IEDEREEN](http://www.batutrecht.nl/download/Voetpaden%20voor%20iedereen.pdf)
+  * Zwolle [Ontwerprichtlijnen](https://toegankelijkestad.zwolle.nl/ontwerprichtlijnen)
   * [ANBO "Stoep en straat toegankelijk in alle fasen"](https://mensenstraat.nl/wp-content/uploads/2014/03/anbo-straat2008stoep36geheel.pdf)
   * [Handboek Nijmegen Toegankelijk](Link)
 * Tools
