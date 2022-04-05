@@ -70,6 +70,16 @@ Wat is een speelterrein en wat is van belang
 * Hoe gaan we om met minimale speelterrein beschrijving
 * Hoe complex kan een speelterrein zijn?
 
+Speelterreinen: welke soorten zijn er:
+* Speelterrein (algemene aanduiding)
+* Speelveld (terrein met natuurlijke ondergrond, meestal gras)
+* Speelplaats (een kleiner terrein)
+* Speelbos (bosgebied ingericht om te spelen)
+* Ontmoetingsplek (meestal voor jongeren)
+* Voetbalveld (formele inrichting)
+* Trapveld (kleiner dan een echt voetbalveld)
+* Jeu de Boules veld
+
 Beschrijving:
 * De eenvoudigste vorm is een punt locatie zonder vorm en oppervlakte nul (we nemen dan een cirkel van 3 meter rond een verondersteld speeltoestel)
 * De meest voorkomende vorm is een vlak (we hebben de omtrek in kaart gebracht en daarmee de locatie en oppervlakte)
