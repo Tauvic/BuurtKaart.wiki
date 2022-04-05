@@ -20,7 +20,8 @@ Het oppervlak is makkelijk te belopen en rollator vriendelijk, is [sneeuw](https
 Waar nodig zijn er voorzieningen voor blinden met relieftegels en geleidelijnen.
 En oversteken van de straat is geen probleem, de [randen](https://wiki.openstreetmap.org/wiki/Key:kerb) zijn zo ingericht dat je er gemakkelijk open en af kan met je rollator. Waar nodig zijn er speciaal ingerichte voetganger oversteekplaatsen ([verkeersveiligheid](https://github.com/Tauvic/BuurtKaart/wiki/Verkeersveiligheid)).
 
-De leidende autoriteit op het gebied van voetpaden is de organisatie [Bouw Advies Toegankelijkheid](http://www.batutrecht.nl/). Zij zijn een non-profit organisatie en kunnen helpen bij toegangkelijkheids vragen: Zie het handboek [Voetpaden voor idereen](http://www.batutrecht.nl/download/Voetpaden%20voor%20iedereen.pdf)
+De leidende autoriteit op het gebied van voetpaden is de organisatie [Bouw Advies Toegankelijkheid](http://www.batutrecht.nl/). Zij zijn een non-profit organisatie en kunnen helpen bij toegangkelijkheids vragen: Zie het handboek [Voetpaden voor idereen](http://www.batutrecht.nl/download/Voetpaden%20voor%20iedereen.pdf). Ook erg nuttig: Scriptie [Bestemming Binnenstad](https://frw.studenttheses.ub.rug.nl/1010/1/Definitief_DouweBonnema.pdf) Een onderzoek naar de bereikbaarheid
+van de binnenstad van Groningen voor blinden en rolstoelgebruikers met betrekking tot de visie.
 
 | Situatie | Wat er aan te doen|
 |--|--|
@@ -140,6 +141,8 @@ Lezen:
   * Wandelnet [campagne](https://www.wandelnet.nl/nieuwsbericht/2021/03/05/Lancering-Voetlicht-campagne-Hou-dit-voetpad-vrij-dan-zijn-wij-ook-blij) 
 * Normen & richtlijnen
   * BAT Utrecht [Advies toegankelijkheid](batutrecht.nl)
+  * Scriptie [Bestemming Binnenstad](https://frw.studenttheses.ub.rug.nl/1010/1/Definitief_DouweBonnema.pdf) Een onderzoek naar de bereikbaarheid
+van de binnenstad van Groningen voor blinden en rolstoelgebruikers met betrekking tot de visie.
   * [Bouwadvies toegankelijkheid - VOETPADEN VOOR IEDEREEN](http://www.batutrecht.nl/download/Voetpaden%20voor%20iedereen.pdf)
   * Zwolle [Ontwerprichtlijnen](https://toegankelijkestad.zwolle.nl/ontwerprichtlijnen)
   * [ANBO "Stoep en straat toegankelijk in alle fasen"](https://mensenstraat.nl/wp-content/uploads/2014/03/anbo-straat2008stoep36geheel.pdf)
